@@ -69,6 +69,7 @@ body {
 
 .container {
     box-sizing:border-box;
+    position:relative;
     background:#fff;
     padding:24px;
     border:1px solid #d7dce3;
@@ -282,6 +283,9 @@ audio {
 #message {
     border-radius:8px;
     line-height:1.4;
+    background:#000 !important;
+    color:#fff !important;
+    font-weight:bold;
 }
 
 #metadata {
@@ -365,34 +369,89 @@ audio {
     }
 }
 
+<style id="autoplayPromptStyle">
+/* Autoplay prompt only — no page-layout changes. */
+main.container {
+    position: relative;
+}
+
+#autoplayPrompt {
+    position: absolute;
+    left: 50%;
+    top: 30%;
+    transform: translate(-50%, -50%);
+
+    z-index: 99999;
+    display: none;
+
+    width: 62%;
+    max-width: 620px;
+    min-height: 160px;
+    padding: 28px;
+    box-sizing: border-box;
+
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 215, 0, 0.58);
+    color: #222;
+    border: 2px solid rgba(180, 150, 0, 0.80);
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.20);
+
+    text-align: center;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+
+#autoplayPromptContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: 100%;
+    text-align: center;
+}
+
+#autoplayPromptContent button {
+    padding: 10px 28px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+}
+</style>
 </style>
 </head>
 
 <body>
 
+
+
 <div class="page-layout">
 
-<aside class="side-container"><b>Notes</b>:<br>
-<div style='margin-bottom:5px;text-align:justify;'><span style='padding-left:35px;'>Upon loading the page, the first song from the database will play automatically; if the database is empty, the "radio stream" (http://radio.streemlion.com:2740/stream) will play. You can load a file of a single song or a playlist by the 'LOAD' button after pressing the 'STOP' button; press the 'Play' button to play the url shown in the 'Url/file' field.</span></div>
-<div style='margin-bottom:5px;text-align:justify;'><span style='padding-left:35px;'>Playlists can be in CSV or m3u format. A CSV/m3u playlist allows single entries of radio station streams, multiple individual songs from YouTube or other sources, and even other 'url playlists'. If a single entry fails (song, radio station, playlist) the next in that list will play. </span>
-<li style='margin:10px 0 15px 40px'>"<b>AUTOPLAY AFTER LOAD</b>" checkbox marked will force the playlist to repeat after finishing.</li>
-</div>
-<div style='margin-bottom:5px;text-align:justify;'><span style='padding-left:35px;'><b>In the primary player, a record of a playlist can correspond to a radio station</b>; typically, the broadcasts are continuous, requiring the user to switch stations manually. Therefore, if a radio station is added to a secondary playlist, playback will not normally advance to the subsequent entries while that station is playing.</span></div>
-<div style='margin-bottom:5px;text-align:justify;'><span style='padding-left:35px;'><b>In the primary player, a playlist entry may correspond to a YouTube playlist</b>; in that case, the playlist loads in the secondary player (it can be exported by clicking the "EXPORT PLAYLIST" button). Generally, YouTube playlists do not function like radio station playlists: when one ends, the next song from the primary playlist plays.</span></div>
-<div style='margin-bottom:5px;text-align:justify;'><span style='padding-left:35px;'>When you click the "Load" button while a "CSV List" is playing, the list is cleared, and only the song, the stream, or the compact audio that was currently playing continue playing.</span></div>
-
-
-Test the possibility to play csv/m3u playlists:<br><br>
-1. copy the following url in the 'Url/file' field: <b>https://pretace.surge.sh/book/jimiHendrixAndOthers.csv</b> Click on 'Play' button.<br>
-2. copy the following url in the 'Url/file' field: <b>https://pretace.surge.sh/book/myBlues.m3u</b> Click on 'Play' button.<br>
-<br><br>
-Use a local html server like 'php -S localhost:8000'
+<aside class="side-container">
+    <b>Notes</b>: Currently under development. Please excuse any inconvenience you may encounter.<br>
 
 </aside>
 
 <main class="container">
 
-<h1 style='width:100%;text-align:center;'>Compassionate Heart of the Mystici Corporis Christi<div style='margin-top:-1px;color:maroon;font-size:12px;'><i style='color:navy'>IndexedDB Audio Player</i></div></h1>
+<div id="autoplayPrompt" role="dialog" aria-live="assertive">
+    <div id="autoplayPromptContent">
+        <div><b style='color:maroon'>The browser prevented autoplay</b>. <br><b style='font-size:24px;'>Click to Start</b></div>
+        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+          <button id="autoplayPlayButton" type="button">PLAY</button>
+          <button id="autoplayCancelButton" type="button">CANCEL</button>
+      </div>
+    </div>
+</div>
+
+<h1 style='width:100%;text-align:center;'>Compassionate Heart of the Mystici Corporis Christi
+    <div style='margin-top:-1px;color:maroon;font-size:16px;'>
+    <i style='color:navy'>Lyric & Prose</i>
+    </div>
+</h1>
 
 <span class=""><label style='padding-right:22.5%'>Author</label><b>Title</b><br>
     <input id="author" type="text" style='width:28%;margin-right:10px;color:red;font-weight:bold;' value='Compassionate Heart'>
@@ -401,73 +460,77 @@ Use a local html server like 'php -S localhost:8000'
 
 <div class="" style='margin-top:5px'> <label>Url/file</label> <input id="urlFileName" style="width:95%;" type="text" placeholder="song.flac, songs.csv, or http://radio.example/stream" value='myBlues.csv'> <label style="color:maroon;cursor:pointer;" onclick="window.open(document.getElementById('urlFileName').value, '_blank')"> <b><span style='font-size:25px'> 📽 </span></b></label></div>
 
-<div class="" style='margin-top:5px'> <label>Lyric Url</label> <input id="urlLyric" style="width:95%;" type="text" value='https://www.google.com/search?q=searcher+lyric'><label style="color:maroon;cursor:pointer;" onclick="window.open(document.getElementById('urlLyric').value, '_blank')"> <b> <span style='font-size:20px'> 🎼 </span></b></label> </div>
+<div class="" style='margin-top:5px'> <label>Lyric/Prose Resource</label> <input id="urlLyric" style="width:95%;" type="text" value='https://www.google.com/search?q=searcher+lyric'><label style="color:maroon;cursor:pointer;" onclick="window.open(document.getElementById('urlLyric').value, '_blank')"> <b> <span style='font-size:20px'> 🎼 </span></b></label> </div>
 
-<div class="buttons">
+<div style='background-color:#BF9903;margin:5px 0 5px 0;padding:5px 5px 5px 5px;border-radius: 15px;'>
+    <div class="buttons">
+        <button id="loadBtn">LOAD</button>
+        <button id="playBtn" style='background-color:navy;color:white;'><b>PLAY</b></button>
+        <button id="stopBtn">STOP</button>
+        <button id="openYoutubeBtn" style='display:none;' disabled>OPEN YOUTUBE</button>
+        <button id='lyricBtn' style='display:none;'>SHOW LYRIC</button>
+        <button id="saveBtn" style='background-color:navy;color:white;'>SAVE</button><label><input id="saveSongCheckbox" type="checkbox" style="width:auto">SONG</label>
+        <button id="exportBtn">EXPORT PLAYLIST</button>
+        <button id="deleteDbBtn">DELETE DB</button><br>
+        <button id="repairDbBtn" style="display:none;background:#8b0000;color:navy;">REPAIR DB</button>
+        <span id="dbVersionNote" style="display:none;font-size:11px;color:#555;margin-left:4px;">fG</span>
+    </div>
 
-    <button id="loadBtn">LOAD</button>
-    <button id="playBtn" style='background-color:navy;color:white;'><b>PLAY</b></button>
-    <button id="stopBtn">STOP</button>
-    <button id="openYoutubeBtn" disabled>OPEN YOUTUBE</button>
-    <button id='lyricBtn'>SHOW LYRIC</button>
-    <button id="saveBtn" style='background-color:navy;color:white;'>SAVE</button><label><input id="saveSongCheckbox" type="checkbox" style="width:auto">SONG</label>
-    <button id="exportBtn">EXPORT PLAYLIST</button>
-    <button id="deleteDbBtn">DELETE DB</button><br>
-    <button id="repairDbBtn" style="display:none;background:#8b0000;color:navy;">REPAIR DB</button>
-    <span id="dbVersionNote" style="display:none;font-size:11px;color:#555;margin-left:4px;">fG</span>
-</div>
-
-<label style='display:none;'>
-    <input id="pauseCheckbox">
-</label>
-
-<label>
-    <input
-        id="autoplayCheckbox"
-        type="checkbox"
-        checked
-        style="width:auto"
-    >
-    AUTOPLAY AFTER LOAD
-</label>
-
-<label>
-    <input
-        id="repeatCheckbox"
-        type="checkbox"
-        style="width:auto"
-    >
-    REPEAT CURRENT
-</label>
-
-<audio id="audio" controls preload="none" style="display:none;width:100%;"></audio>
-
-<div id="youtubeAudioControls" aria-label="YouTube audio controls" style="display:none;">
-    <button type="button" id="ytAudioPlay">PLAY</button>
-    <button type="button" id="ytAudioPause">PAUSE</button>
-    <button type="button" id="ytAudioStop">STOP</button>
-    <input id="ytAudioSeek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek">
-    <span id="ytAudioTime">0:00 / 0:00</span>
-    <label style="display:flex;align-items:center;gap:5px;margin:0;">
-        VOL
-        <input id="ytAudioVolume" type="range" min="0" max="100" value="100" step="1" aria-label="Volume">
+    <label style='display:none;'>
+        <input id="pauseCheckbox">
     </label>
-</div>
 
+    <label>
+        <input
+            id="autoplayCheckbox"
+            type="checkbox"
+            checked
+            style="width:auto"
+        >
+        AUTOPLAY AFTER LOAD
+    </label>
+
+    <label>
+        <input
+            id="repeatCheckbox"
+            type="checkbox"
+            style="width:auto"
+        >
+        REPEAT CURRENT
+    </label>
+
+    <audio id="audio" controls preload="none" style="display:none;width:100%;"></audio>
+
+    <div id="youtubeAudioControls" aria-label="YouTube audio controls" style="display:none;">
+        <button type="button" id="ytAudioPlay">PLAY</button>
+        <button type="button" id="ytAudioPause">PAUSE</button>
+        <button type="button" id="ytAudioStop">STOP</button>
+        <input id="ytAudioSeek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek">
+        <span id="ytAudioTime">0:00 / 0:00</span>
+        <label style="display:flex;align-items:center;gap:5px;margin:0;">
+            VOL
+            <input id="ytAudioVolume" type="range" min="0" max="100" value="100" step="1" aria-label="Volume">
+        </label>
+    </div>
+</div>
+<div style='background-color:#E0BFB8;margin:15px 0 5px 0;padding:5px 5px 5px 5px;border-radius: 15px;'>
 <div id="youtubePlayer"></div>
 
-<label for="youtubePlaylistSelect">Secondary playlist</label>
-<select id="youtubePlaylistSelect" disabled>
-    <option>No playlist loaded</option>
-</select>
 
-<label for="stationSelect" style='display:block;margin-top:10px;'>
-    Audio source: <span id="sourceTypeText">None</span>
-</label>
-<select id="stationSelect" disabled>
-    <option>No audio source loaded</option>
-</select>
 
+<div for="stationSelect" style='padding:10px 0 0 5px;color:navy;font-size:16px;'>
+    <b>Primary Playlist:</b> <span id="sourceTypeText" style='display:none;'>None</span>
+
+    <select id="stationSelect" style='margin-top:5px;' disabled>
+        <option>No audio source loaded</option>
+    </select>
+</div>
+
+<div for="youtubePlaylistSelect" style='padding:10px 0 0 5px;color:navy;'><b>Secondary Playlist ...</b>
+    <select id="youtubePlaylistSelect" style='margin-left:5px;' disabled>
+        <option>No playlist loaded</option>
+    </select>
+</div>
 <div id="nowPlaying">
     <strong>Now Playing:</strong>
     <span id="nowPlayingText">Nothing</span>
@@ -477,35 +540,80 @@ Use a local html server like 'php -S localhost:8000'
 <div id="message">
     Initializing...
 </div>
-
+</div>
 <div id="debug"></div>
 
 </main>
 
 
-<aside class="side-container"><h1 style='text-align:center;'>Tetrahedra playlists</h1>
-<div style='padding-left:10px;margin-bottom:5px;text-align:justify;'><span style='padding-left:30px;'>
-A "tetrahedron-type" playlist is a CSV or m3u file containing a list of exactly five entries. The first four correspond to the tetrahedron itself, while the fifth corresponds to its center of gravity. Each entry can be an individual song or a playlist URL; the fifth can act as a connector between tetrahedra. This allows tetrahedra to be chained together, facilitating the management of long chains, transitions between different elements, and shared exchanges.</span></div><br>
-<h1 style='color:#cccc33;text-align:center;'><b>Tribute to Normandy's World Heroes</b></h1>
-<div style='padding-left:10px;'>1. The World Heroes of Omaha Beach (~2.400 to 2.500): <br><span style='padding-left:20px;'><b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/t1Omaha.csv'">🎵 Omaha Tribute Playlist (CSV)</b> <img src='Flag_of_the_United_States_(DDD-F-416E_specifications).svg.webp' style='margin-left:10px;width:10%;'></div>
-<div style='padding-left:10px;'>2. The World Heroes of Gold Beach (~1.100): <br><span style='padding-left:20px;'><b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/t2Gold.csv'">🎵 Gold Tribute Playlist (CSV)</b><img src='Flag_of_the_United_Kingdom_(1-2).svg.webp' style='margin-left:10px;width:10%;'></div>
-<div style='padding-left:10px;'>3. The World Heroes of Juno Beach (~961): <br><span style='padding-left:20px;'><b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/t3Juno.csv'">🎵 Juno Tribute Playlist (CSV)</b><img src='Flag_of_Canada_(Pantone).svg.webp' style='margin-left:10px;width:10%;'></div>
-<div style='padding-left:10px;'>4. The World Heroes of Sword Beach (~683): <br><span style='padding-left:20px;'><b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/t4Sword.csv'">🎵 Sword Tribute Playlist (CSV)</b><img src='Flag_of_the_United_Kingdom_(1-2).svg.webp' style='margin-left:10px;width:10%;'></div>
-<div style='padding-left:10px;'>5. The World Heroes of Utah Beach (~197): <br><span style='padding-left:20px;'><b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/t5Utah.csv'">🎵 Utah Tribute Playlist (CSV)</b><img src='Flag_of_the_United_States_(DDD-F-416E_specifications).svg.webp' style='margin-left:10px;width:10%;'></div>
-<br>
-<div style='width:100%;text-align:right;padding-right:40px;color:'><i>Courtesy of</i> <a href='https://diaspora.psyco.fr/tags/trondiasporapsycofr_1745558058926' target='_blank' style='color:navy;cursor:pointer;text-decoration: none;'><b>The Lady</b></a></div>
-<br><br>
-<div style='padding-left:10px;color:maroon;'><b>
-    Friends:</br>
-        <span style='padding-left:10px;'><a href='https://diaspora.psyco.fr/people/d20083707bd50132351e00224d868582' target='_blank' style='cursor:pointer;text-decoration: none;'><u>E</u>ric Schaber</a>: <b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/sinatra0.csv'">sinatra@diaspora.psyco.fr</b></span>
-    <br><br>
+<aside class="side-container">
 
-    Downloads:<br>
-        <a href='https://pretace.surge.sh/book/musicHeart.zip' target='_blank' style='padding-left:10px;color:navy;text-decoration: none;'><u>m</u>usicHeart.zip</a>
-</div>
+
+    <h1 style='width:100%;color:#BF9903;text-align:center;'></h1>
+        <div style='padding-left:10px;'><span style='padding-left:20px;'><b style='font-size:25px;color:#BF9903;font-weight: bold; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/howToUse.csv'; loadAction();">🪶 HowToUse this App</b> <img src='' style='margin-left:10px;width:10%;'></div>
+        <br>
+
+
+        <h1 style='color:#cccc33;text-align:center;'><b>Tribute to Normandy's World Heroes</b></h1>
+        <div style='padding-left:10px;'>1. The World Heroes of Omaha Beach (~2.400 to 2.500): <br><span style='padding-left:20px;'><b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/t1Omaha.csv';loadAction();">🎵 Omaha Tribute Playlist (CSV)</b> <img src='Flag_of_the_United_States_(DDD-F-416E_specifications).svg.webp' style='margin-left:10px;width:10%;'></div>
+        <div style='padding-left:10px;'>2. The World Heroes of Gold Beach (~1.100): <br><span style='padding-left:20px;'><b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/t2Gold.csv';loadAction();">🎵 Gold Tribute Playlist (CSV)</b><img src='Flag_of_the_United_Kingdom_(1-2).svg.webp' style='margin-left:10px;width:10%;'></div>
+        <div style='padding-left:10px;'>3. The World Heroes of Juno Beach (~961): <br><span style='padding-left:20px;'><b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/t3Juno.csv';loadAction();">🎵 Juno Tribute Playlist (CSV)</b><img src='Flag_of_Canada_(Pantone).svg.webp' style='margin-left:10px;width:10%;'></div>
+        <div style='padding-left:10px;'>4. The World Heroes of Sword Beach (~683): <br><span style='padding-left:20px;'><b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/t4Sword.csv';loadAction();">🎵 Sword Tribute Playlist (CSV)</b><img src='Flag_of_the_United_Kingdom_(1-2).svg.webp' style='margin-left:10px;width:10%;'></div>
+        <div style='padding-left:10px;'>5. The World Heroes of Utah Beach (~197): <br><span style='padding-left:20px;'><b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/t5Utah.csv';loadAction();">🎵 Utah Tribute Playlist (CSV)</b><img src='Flag_of_the_United_States_(DDD-F-416E_specifications).svg.webp' style='margin-left:10px;width:10%;'></div>
+
+        <div style='width:100%;text-align:right;padding-right:40px;color:'><i>Courtesy of</i> <a href='https://diaspora.psyco.fr/tags/trondiasporapsycofr_1745558058926' target='_blank' style='color:navy;cursor:pointer;text-decoration: none;'><b>The Lady</b></a></div>
+        <br><br>
+
+
+    <div id='shiftCol1' style='display:none'>
+    <h1 id='prose' style='width:100%;text-align:center;cursor:pointer;color:red;font-size:20px;padding-right:100px;'  onclick='toggleShifts()'><span style="color: red; font-weight: bold; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);"> Prose ▶ </span><i style='opacity: 0.3;'>Lyric</i></h1>
+
+        <div style='padding-left:10px;color:maroon;'>
+            <b>The Myistici Corporis Christi</b>:</br>
+                <span style='color:navy;padding-left:10px;'><b>Pio XII</b>:<b style='color:#BF9903;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/pioxii.csv'; loadAction();"> pioxii.csv</b></span><br>
+
+                 <span style='color:navy;padding-left:10px;'><b>TACE Ontology</b>:<b style='color:#BF9903;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/taceDocs.csv'; loadAction();"> Philosophy, Semantic, Axioms, ...</b></span>
+
+        </div><br>
+
+        <div style='padding-left:10px;color:maroon;'>
+            <b>Neuroscience, Consciousness, and Worlds</b>:</br>
+                <span style='color:navy;padding-left:10px;'><b>Neuropsyche</b>:<b style='color:#BF9903;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/neuropsyche.csv'; loadAction();"> neuropsyche.csv</b></span><br>
+
+                <span style='color:navy;padding-left:10px;'><b>TACE</b>:<b style='color:#BF9903;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/neuropsyche.csv'; loadAction();"> tace.csv</b></span><br>
+
+                <span style='color:navy;padding-left:10px;'><b>Psychedelics</b>:<b style='color:#BF9903;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/neuropsyche.csv'; loadAction();"> dmt.csv</b></span><br>
+            <br>
+
+            <b>Friends</b>:</br>
+                <span style='color:navy;padding-left:10px;'><b>A. Gallimore (CSV)</b>:<b style='color:#BF9903;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/gallimore0.csv'; loadAction();"> gallimore0.csv</b></span>
+            <br><br>
+
+            <!--Downloads:<br>
+                <a href='https://pretace.surge.sh/book/musicHeart.zip' target='_blank' style='padding-left:10px;color:navy;text-decoration: none;'><u>m</u>usicHeart.zip</a>-->
+        </div>
+    </div>
+
+    <div id='shiftCol2' style='display:block'>
+    <h1 id='lyric' style='width:100%;text-align:center;cursor:pointer;color:red;font-size:20px;padding-right:100px;' onclick='toggleShifts()'><span style="color: red; font-weight: bold; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);"> Lyric ▶ </span><i style='opacity: 0.3;'>Prose</i>
+</b></h1>
+
+        <div style='padding-left:10px;color:navy;'><b>Internet Radio</b>: <b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/blues_final.m3u';loadAction();">1735 stations</b> 🎶 <b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/myBlues.csv';loadAction();">myBlues</b><br>
+        <b>YoutTube List</b>: <b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/mediterranean.csv';loadAction();">Sweet Mediterranean</b></div><br>
+
+        <div style='padding-left:10px;color:maroon;'><b>
+            Friends:</br>
+                <span style='padding-left:10px;'><a href='https://diaspora.psyco.fr/people/d20083707bd50132351e00224d868582' target='_blank' style='cursor:pointer;text-decoration: none;'><u>E</u>ric Schaber</a>: <b style='color:#cccc33;cursor:pointer;' onclick="document.getElementById('urlFileName').value='https://pretace.surge.sh/book/sinatra0.csv';loadAction();">sinatra@diaspora.psyco.fr</b></span>
+            <br><br>
+
+            <!--Downloads:<br>
+                <a href='https://pretace.surge.sh/book/musicHeart.zip' target='_blank' style='padding-left:10px;color:navy;text-decoration: none;'><u>m</u>usicHeart.zip</a>-->
+        </div>
+    </div>
+
 </aside>
 
-</div>
+
 
 
 <script>
@@ -544,7 +652,7 @@ const DEFAULT_RADIO_RECORD = {
 };
 
 const DEFAULT_PLAYLIST_URL =
-    "https://pretace.surge.sh/book/t1Omaha.csv";
+    "./howToUse.csv";
 
 const AUDIO_EXTENSIONS = [
     ".mp3",
@@ -650,7 +758,11 @@ const state = {
 
     playing: false,
 
-    paused: false
+    paused: false,
+
+    initializing: false,
+
+    awaitingUserPlay: false
 };
 
 let metadataController = null;
@@ -837,6 +949,7 @@ ytAudioVolume.addEventListener(
     }
 );
 let youtubePlaylistGeneration = 0;
+let youtubePlaylistLoadGeneration = 0;
 let youtubeNoAudioSince = null;
 let youtubeWatchdogTimer = null;
 let handlingYouTubeEnd = false;
@@ -846,6 +959,7 @@ let secondaryNoAudioGeneration = 0;
 let primaryNoAudioTimer = null;
 let primaryNoAudioGeneration = 0;
 let handlingAudioEnd = false;
+let playAttemptGeneration = 0;
 
 
 /* =========================================================
@@ -868,6 +982,23 @@ function rememberLastPlayback(record) {
     catch (error) {
         // Storage may be unavailable.
     }
+}
+
+
+function getHashRowIndex() {
+    const hash = window.location.hash;
+
+    if (!hash) return null;
+
+    const value = hash.slice(1).trim();
+
+    if (!/^\d+$/.test(value)) return null;
+
+    const row = Number.parseInt(value, 10);
+
+    if (!Number.isSafeInteger(row) || row < 1) return null;
+
+    return row - 1;
 }
 
 
@@ -923,7 +1054,24 @@ function clearLastPlayback() {
    MESSAGE
    ========================================================= */
 
+let httpGuardActive = false;
+
 function message(text, type="info") {
+
+    /*
+     * While the HTTP guard is visible, background audio events or older
+     * asynchronous operations must not replace its message.
+     */
+    if (httpGuardActive) {
+        return;
+    }
+
+    if (state.awaitingUserPlay) {
+        messageBox.style.setProperty("display", "none", "important");
+        return;
+    }
+
+    showMessageBox();
 
     messageBox.textContent = text;
 
@@ -946,6 +1094,264 @@ function message(text, type="info") {
     }
 }
 
+
+/* =========================================================
+   REMOTE HTTP RESOURCE GUARD
+   ========================================================= */
+
+function isLocalServer() {
+    return location.hostname === "localhost" ||
+           location.hostname === "127.0.0.1" ||
+           location.hostname === "::1";
+}
+
+function isBlockedRemoteHTTP(value) {
+    if (isLocalServer()) return false;
+
+    if (location.protocol !== "https:") {
+        return false;
+    }
+
+    try {
+        return new URL(
+            String(value || "").trim(),
+            document.baseURI
+        ).protocol === "http:";
+    }
+    catch (error) {
+        return false;
+    }
+}
+
+function clearHTTPGuard() {
+    httpGuardActive = false;
+}
+
+function showMessageBox() {
+    messageBox.style.removeProperty("display");
+}
+
+function hideMessageBox() {
+    messageBox.style.setProperty("display", "none", "important");
+}
+
+function showHTTPGuard(record) {
+
+    httpGuardActive = true;
+
+    messageBox.innerHTML = "";
+
+    const totalItems = Array.isArray(state.series)
+        ? state.series.length
+        : 0;
+
+    const httpsItems = Array.isArray(state.series)
+        ? state.series.filter(item => {
+            try {
+                return new URL(
+                    item.urlFileName,
+                    document.baseURI
+                ).protocol === "https:";
+            }
+            catch (error) {
+                return false;
+            }
+        }).length
+        : 0;
+
+    const text = document.createElement("div");
+    text.style.marginBottom = "10px";
+    text.textContent =
+        `This resource uses HTTP and cannot be requested from this page. ` +
+        `The playlist contains ${totalItems} item${totalItems === 1 ? "" : "s"}, ` +
+        `of which ${httpsItems} ${httpsItems === 1 ? "is" : "are"} available over HTTPS. ` +
+        `Choose PAUSE to inspect the playlist, or NEXT HTTPS AVAILABLE to skip directly to an HTTPS item.`;
+
+    const urlText = document.createElement("div");
+    urlText.style.marginBottom = "12px";
+    urlText.style.overflowWrap = "anywhere";
+    urlText.textContent = record?.urlFileName || "";
+
+    const actions = document.createElement("div");
+    actions.style.display = "flex";
+    actions.style.justifyContent = "center";
+    actions.style.gap = "10px";
+    actions.style.flexWrap = "wrap";
+
+    const pauseButton = document.createElement("button");
+    pauseButton.type = "button";
+    pauseButton.textContent = "PAUSE";
+
+    const nextButton = document.createElement("button");
+    nextButton.type = "button";
+    nextButton.textContent = "NEXT HTTPS AVAILABLE";
+
+    pauseButton.addEventListener("click", () => {
+
+        clearHTTPGuard();
+        hideAutoplayPrompt();
+        showMessageBox();
+
+        state.playing = false;
+        state.paused = true;
+        state.awaitingUserPlay = false;
+
+        if (typeof stopPrimaryNoAudioTimer === "function") {
+            stopPrimaryNoAudioTimer();
+        }
+
+        message(
+            "Application paused. The playlist and current row were kept.",
+            "info"
+        );
+        updateDebug();
+    });
+
+    nextButton.addEventListener("click", async () => {
+
+        const records = Array.isArray(state.series)
+            ? state.series
+            : [];
+
+        if (!records.length) {
+            clearHTTPGuard();
+            hideAutoplayPrompt();
+            message(
+                "No playlist is available.",
+                "info"
+            );
+            return;
+        }
+
+        const startIndex =
+            Number.isInteger(state.index)
+                ? state.index
+                : -1;
+
+        let nextHTTPSIndex = -1;
+
+        /*
+         * Search cyclically from the current row. This is independent of
+         * the previous guard invocation, so it works every time.
+         */
+        for (let offset = 1; offset <= records.length; offset++) {
+
+            const candidateIndex =
+                (startIndex + offset + records.length) %
+                records.length;
+
+            try {
+                const candidateURL =
+                    new URL(
+                        records[candidateIndex].urlFileName,
+                        document.baseURI
+                    );
+
+                if (candidateURL.protocol === "https:") {
+                    nextHTTPSIndex = candidateIndex;
+                    break;
+                }
+            }
+            catch (error) {
+                /* Ignore malformed candidates and continue searching. */
+            }
+        }
+
+        if (nextHTTPSIndex === -1) {
+
+            clearHTTPGuard();
+            hideAutoplayPrompt();
+
+            state.playing = false;
+            state.paused = true;
+            state.awaitingUserPlay = false;
+
+            message(
+                "No HTTPS resource is available in this playlist.",
+                "info"
+            );
+            updateDebug();
+            return;
+        }
+
+        const nextRecord =
+            records[nextHTTPSIndex];
+
+        state.index = nextHTTPSIndex;
+        state.currentUrl = nextRecord.urlFileName;
+        state.previousUrl = nextRecord.urlFileName;
+        state.playing = false;
+        state.paused = false;
+        state.awaitingUserPlay = false;
+
+        if (typeof fillRecordFields === "function") {
+            fillRecordFields(nextRecord);
+        }
+
+        if (typeof showRecord === "function") {
+            showRecord(nextRecord);
+        }
+
+        if (typeof updateSourceType === "function") {
+            updateSourceType(nextRecord);
+        }
+
+        if (typeof updateStationList === "function") {
+            updateStationList();
+        }
+
+        updateDebug();
+
+        /*
+         * The selected target is HTTPS. Remove the guard before playback so
+         * normal success/error messages are permitted again.
+         */
+        clearHTTPGuard();
+        hideAutoplayPrompt();
+
+        try {
+            await playRecord(nextRecord);
+        }
+        catch (error) {
+            message(
+                `Audio source playback failed:\n${error.message}`,
+                "error"
+            );
+            updateDebug();
+        }
+    });
+
+    actions.append(
+        pauseButton,
+        nextButton
+    );
+
+    messageBox.append(
+        text,
+        urlText,
+        actions
+    );
+
+    messageBox.style.background = "#fff3cd";
+
+    pauseButton.focus();
+
+    /*
+     * Returning false gives every caller an unambiguous "blocked" result.
+     */
+    return false;
+}
+
+function guardRemoteRequest(url, record = null) {
+
+    if (!isBlockedRemoteHTTP(url)) {
+        return true;
+    }
+
+    return showHTTPGuard(
+        record || { urlFileName: url }
+    );
+}
 
 function setInitializedMessage() {
 
@@ -1256,6 +1662,8 @@ function getRecords() {
 }
 
 
+
+
 function saveRecord(record) {
 
     return ensureDB().then(
@@ -1530,6 +1938,18 @@ function youtubePlaylistInfo(value) {
 }
 
 
+function normalizeYouTubeUrl(value) {
+
+    const videoId = youtubeVideoId(value);
+
+    if (!videoId) {
+        return value;
+    }
+
+    return `https://www.youtube.com/watch?v=${encodeURIComponent(videoId)}`;
+}
+
+
 function isYouTube(value) {
 
     return Boolean(
@@ -1597,7 +2017,9 @@ function ensureYouTubeAPI() {
 
 function updateYouTubePlaylist(
     list,
-    selectedIndex
+    selectedIndex,
+    enabled = true,
+    playlistId = null
 ) {
 
     youtubePlaylistSelect.replaceChildren();
@@ -1611,6 +2033,9 @@ function updateYouTubePlaylist(
         !list ||
         !list.length
     ) {
+
+        /* Invalidate any older asynchronous playlist resolver. */
+        youtubePlaylistLoadGeneration++;
 
         activeSecondaryPlaylist =
             null;
@@ -1633,64 +2058,100 @@ function updateYouTubePlaylist(
         return;
     }
 
+    const resolvedPlaylistId =
+        playlistId ||
+        activeSecondaryPlaylist?.list ||
+        youtubePlaylistInfo(state.currentUrl)?.list ||
+        "";
+
+    const previousRecords =
+        activeSecondaryPlaylist?.list === resolvedPlaylistId
+            ? (activeSecondaryPlaylist?.records || [])
+            : [];
+
+    const records = list.map((videoId, index) => {
+
+        const previous = previousRecords[index];
+
+        return {
+            author: previous?.author || "YouTube",
+            title: previous?.title || videoId,
+            urlFileName: normalizeYouTubeUrl(
+                `https://www.youtube.com/watch?v=${encodeURIComponent(videoId)}`
+            ),
+            urlLyric: previous?.urlLyric || ""
+        };
+    });
+
     youtubePlaylistSelect.disabled =
-        false;
+        !enabled;
 
     activeSecondaryPlaylist = {
-        list: youtubePlaylistInfo(state.currentUrl)?.list || "",
-        index: selectedIndex
+        list: resolvedPlaylistId,
+        index: selectedIndex,
+        records
     };
 
-    list.forEach(
-        (videoId, index) => {
+    list.forEach((videoId, index) => {
 
-            const option =
-                document.createElement(
-                    "option"
-                );
-
-            option.value =
-                String(index);
-
-            option.dataset.videoId =
-                videoId;
-
-            option.textContent =
-                `${index + 1}. ${videoId}`;
-
-            option.selected =
-                index === selectedIndex;
-
-            youtubePlaylistSelect.append(
-                option
+        const option =
+            document.createElement(
+                "option"
             );
 
-            fetch(
-                `https://www.youtube.com/oembed?url=${encodeURIComponent(
-                    `https://www.youtube.com/watch?v=${videoId}`
-                )}&format=json`
+        option.value =
+            String(index);
+
+        option.dataset.videoId =
+            videoId;
+
+        option.dataset.url =
+            records[index].urlFileName;
+
+        option.textContent =
+            `${index + 1}. ${records[index].title}`;
+
+        option.selected =
+            index === selectedIndex;
+
+        youtubePlaylistSelect.append(
+            option
+        );
+
+        fetch(
+            `https://www.youtube.com/oembed?url=${encodeURIComponent(
+                records[index].urlFileName
+            )}&format=json`
+        )
+            .then(response =>
+                response.ok
+                    ? response.json()
+                    : null
             )
-                .then(response =>
-                    response.ok
-                        ? response.json()
-                        : null
-                )
-                .then(data => {
+            .then(data => {
 
-                    if (
-                        generation ===
-                            youtubePlaylistGeneration &&
-                        data &&
-                        data.title
-                    ) {
+                if (
+                    generation ===
+                        youtubePlaylistGeneration &&
+                    data &&
+                    data.title
+                ) {
 
-                        option.textContent =
-                            `${index + 1}. ${data.title} (${videoId})`;
-                    }
-                })
-                .catch(() => {});
-        }
-    );
+                    records[index].title =
+                        csvSafeField(data.title);
+
+                    records[index].author =
+                        csvSafeField(
+                            data.author_name ||
+                            records[index].author
+                        );
+
+                    option.textContent =
+                        `${index + 1}. ${data.title}`;
+                }
+            })
+            .catch(() => {});
+    });
 }
 
 
@@ -1724,9 +2185,14 @@ function restartYouTubeSource(
 ) {
 
     const playlistInfo =
-        youtubePlaylistInfo(
-            state.currentUrl
-        );
+        activeSecondaryPlaylist?.list
+            ? {
+                list: activeSecondaryPlaylist.list,
+                index
+            }
+            : youtubePlaylistInfo(
+                state.currentUrl
+            );
 
     if (
         !youtubePlayer ||
@@ -1842,6 +2308,8 @@ function startPrimaryNoAudioTimer() {
     stopPrimaryNoAudioTimer();
 
     if (
+        state.initializing ||
+        state.awaitingUserPlay ||
         !autoplayCheckbox.checked ||
         repeatCheckbox.checked ||
         state.series.length < 2 ||
@@ -1978,6 +2446,9 @@ async function loadYouTubeSource(
     shouldPlay
 ) {
 
+    const loadGeneration =
+        ++youtubePlaylistLoadGeneration;
+
     if (!playlistInfo) {
 
         updateYouTubePlaylist(
@@ -1986,105 +2457,172 @@ async function loadYouTubeSource(
         );
 
         if (shouldPlay) {
-
-            youtubePlayer.loadVideoById(
-                videoId
-            );
-
+            youtubePlayer.loadVideoById(videoId);
         }
         else {
-
-            youtubePlayer.cueVideoById(
-                videoId
-            );
+            youtubePlayer.cueVideoById(videoId);
         }
 
         return;
     }
 
+    /*
+     * IMPORTANT:
+     * YouTube's getPlaylist() can continue to return the PREVIOUS playlist
+     * for a short time after loadPlaylist() is called.  The old code accepted
+     * that stale result and rebuilt Secondary Playlist from it.  That is why
+     * selecting a second primary row could play the new video while leaving
+     * the old secondary playlist in place.
+     *
+     * The requested playlist is therefore not considered resolved until the
+     * player reports a playlist containing the requested video AND, when the
+     * playlist ID changed, the reported playlist differs from the previous
+     * playlist snapshot.
+     */
+    const previousPlaylist =
+        youtubePlayer.getPlaylist?.() || [];
+
+    const previousPlaylistSignature =
+        previousPlaylist.join("|");
+
+    const previousPlaylistId =
+        activeSecondaryPlaylist?.list || null;
+
     activeSecondaryPlaylist = {
         list: playlistInfo.list,
-        index: playlistInfo.index
+        index: playlistInfo.index,
+        records: []
     };
 
-    const loadPlaylist =
-        shouldPlay
-            ? "loadPlaylist"
-            : "cuePlaylist";
+    youtubePlaylistSelect.replaceChildren();
+    youtubePlaylistSelect.disabled = true;
 
-    youtubePlayer[loadPlaylist]({
+    const loadingOption =
+        document.createElement("option");
+
+    loadingOption.textContent =
+        "Loading YouTube playlist...";
+
+    youtubePlaylistSelect.append(loadingOption);
+
+    youtubePlaylistGeneration++;
+
+    const loadMethod =
+        shouldPlay ? "loadPlaylist" : "cuePlaylist";
+
+    /* Stop the previous playlist before requesting the new one. */
+    try {
+        youtubePlayer.stopVideo();
+    }
+    catch (error) {
+        /* The player may not yet have a stoppable video. */
+    }
+
+    youtubePlayer[loadMethod]({
         list: playlistInfo.list,
         index: playlistInfo.index
     });
 
-    for (
-        let attempt = 0;
-        attempt < 20;
-        attempt++
-    ) {
+    for (let attempt = 0; attempt < 60; attempt++) {
 
-        await new Promise(
-            resolve =>
-                setTimeout(
-                    resolve,
-                    100
-                )
-        );
-
-        const playlist =
-            youtubePlayer.getPlaylist();
+        await new Promise(resolve => setTimeout(resolve, 100));
 
         if (
-            !playlist ||
-            !playlist.length
+            loadGeneration !==
+            youtubePlaylistLoadGeneration
         ) {
+            return;
+        }
+
+        const playlist =
+            youtubePlayer.getPlaylist?.() || [];
+
+        if (!playlist.length) {
+            continue;
+        }
+
+        const videoIndex =
+            playlist.indexOf(videoId);
+
+        /*
+         * Never accept a playlist merely because getPlaylist() is non-empty.
+         * The requested primary-row video must actually belong to it.
+         */
+        if (videoIndex < 0) {
+            continue;
+        }
+
+        const playlistSignature =
+            playlist.join("|");
+
+        const playlistChanged =
+            previousPlaylistId === null ||
+            previousPlaylistId === playlistInfo.list ||
+            playlistSignature !== previousPlaylistSignature;
+
+        if (!playlistChanged) {
+            continue;
+        }
+
+        const reportedIndex =
+            youtubePlayer.getPlaylistIndex();
+
+        const reportedVideoId =
+            youtubePlayer.getVideoData?.()?.video_id || "";
+
+        /*
+         * Ask YouTube to settle on the requested item.  Do not rebuild the
+         * Secondary Playlist until both playlist membership and item position
+         * agree with the requested primary row.
+         */
+        if (
+            reportedIndex !== videoIndex ||
+            reportedVideoId !== videoId
+        ) {
+
+            youtubePlayer[loadMethod]({
+                list: playlistInfo.list,
+                index: videoIndex
+            });
 
             continue;
         }
 
         updateYouTubePlaylist(
             playlist,
-            youtubePlayer.getPlaylistIndex()
+            videoIndex,
+            true,
+            playlistInfo.list
         );
 
-        const videoIndex =
-            playlist.indexOf(
-                videoId
-            );
-
-        if (videoIndex >= 0) {
-
-            youtubePlayer[loadPlaylist]({
-                list: playlistInfo.list,
-                index: videoIndex
-            });
-
-        }
-        else {
-
-            youtubePlayer[
-                shouldPlay
-                    ? "loadVideoById"
-                    : "cueVideoById"
-            ](
-                videoId
-            );
-        }
 
         return;
     }
+
+    if (
+        loadGeneration !==
+        youtubePlaylistLoadGeneration
+    ) {
+        return;
+    }
+
+    /*
+     * The playlist could not be verified.  Do NOT populate Secondary Playlist
+     * from a stale getPlaylist() result.  Fall back to the requested video so
+     * the primary row still works, while leaving the secondary selector clear.
+     */
+    updateYouTubePlaylist([], 0);
 
     youtubePlayer[
         shouldPlay
             ? "loadVideoById"
             : "cueVideoById"
-    ](
-        videoId
-    );
+    ](videoId);
 }
 
 
-async function loadYouTubeRecord(
+
+async function loadYouTubeRecordV4(
     record,
     shouldPlay
 ) {
@@ -2124,8 +2662,6 @@ async function loadYouTubeRecord(
     }
 
     startYouTubeWatchdog();
-
-    audio.pause();
 
     audio.removeAttribute("src");
 
@@ -2189,6 +2725,14 @@ async function loadYouTubeRecord(
 
                                             state.paused =
                                                 false;
+
+                                            state.awaitingUserPlay =
+                                                false;
+
+                                            // Actual YouTube playback has started.
+                                            // Keep the existing message UI untouched;
+                                            // only remove the autoplay prompt.
+                                            hideAutoplayPrompt();
 
                                             youtubeNoAudioSince =
                                                 null;
@@ -2384,7 +2928,7 @@ async function loadYouTubeRecord(
             false;
 
         message(
-            "YouTube audio is ready; waiting for playback.",
+            "On Air.",
             "info"
         );
     }
@@ -2398,66 +2942,27 @@ async function playYouTubeRecord(
     validate(record);
 
     showRecord(record);
-
     updateStationList();
+    showYouTubeAudioControls(true);
 
-    if (!youtubePlayer) {
+    // Every primary-row YouTube selection goes through the same complete
+    // loader. This is essential: the loader is responsible for resolving
+    // the playlist, rebuilding Secondary Playlist, and persisting it.
+    await loadYouTubeRecordV4(
+        record,
+        true
+    );
 
-        await loadYouTubeRecord(
-            record,
-            true
-        );
-
+    if (youtubePlayer) {
+        youtubePlayer.playVideo();
     }
-    else {
-
-        const videoId =
-            youtubeVideoId(
-                record.urlFileName
-            );
-
-        const playlistInfo =
-            youtubePlaylistInfo(
-                record.urlFileName
-            );
-
-        await loadYouTubeSource(
-            videoId,
-            playlistInfo,
-            true
-        );
-    }
-
-    youtubePlayer.playVideo();
-
-    state.playing =
-        false;
 
     message(
-        "YouTube audio is ready; press PLAY to start.",
+        "On Air",
         "info"
     );
-
-    const retryPlayback =
-        () => {
-
-            if (
-                !state.playing &&
-                youtubePlayer
-            ) {
-
-                return true;
-            }
-        };
-
-    document.addEventListener(
-        "pointerdown",
-        retryPlayback,
-        {
-            once: true
-        }
-    );
 }
+
 
 
 function openCurrentYouTube() {
@@ -2485,37 +2990,17 @@ function openCurrentYouTube() {
 
 function getSecondaryPlaylistRecords() {
 
-    const playlistInfo =
-        youtubePlaylistInfo(state.currentUrl);
-
     if (
-        !playlistInfo ||
+        !activeSecondaryPlaylist ||
+        !activeSecondaryPlaylist.records ||
         youtubePlaylistSelect.disabled
     ) {
         return [];
     }
 
-    return Array.from(
-        youtubePlaylistSelect.options
-    ).map((option, index) => {
-        const videoId =
-            option.dataset.videoId || option.textContent;
-        const title =
-            option.textContent
-                .replace(/^\d+\.\s*/, "")
-                .replace(` (${videoId})`, "")
-                .trim();
-
-        return {
-            author: "YouTube",
-            title,
-            urlFileName:
-                `https://www.youtube.com/watch?v=${videoId}` +
-                `&list=${encodeURIComponent(playlistInfo.list)}` +
-                `&index=${index + 1}`,
-            urlLyric: ""
-        };
-    });
+    return activeSecondaryPlaylist.records.map(
+        record => ({ ...record })
+    );
 }
 
 
@@ -2547,15 +3032,16 @@ function updateYouTubeMetadata() {
             videoData.title
         );
 
-    author.value =
-        artist;
-
-    title.value =
-        videoTitle;
-
-    nowPlayingText.textContent =
-        `${artist} — ${videoTitle}`;
-
+    /*
+     * YouTube metadata describes the underlying media resource.
+     * It must NEVER replace the Author/Title fields of the current
+     * playlist record. Those fields belong to the CSV/M3U/DB item
+     * and are also the authoritative values used by SAVE.
+     *
+     * In particular, a CSV item may point to a YouTube video. The
+     * front page must continue to show the CSV item's metadata even
+     * while YouTube reports its own title/author.
+     */
     metadataText.textContent =
         `YouTube metadata: ${artist} — ${videoTitle}`;
 }
@@ -2730,11 +3216,11 @@ function parseM3U(text) {
 
 async function loadM3U(
     url,
-    shouldPlay = false
+    shouldPlay = false,
+    prepareAudio = true
 ) {
 
-    const response =
-        await fetch(cacheBustedURL(url), { cache: "no-store" });
+    const response = await fetchPlaylist(url);
 
     if (!response.ok) {
 
@@ -2798,8 +3284,17 @@ async function loadM3U(
     state.series =
         records;
 
+    const hashIndex = getHashRowIndex();
+
+    const selectedIndex =
+        hashIndex !== null &&
+        hashIndex >= 0 &&
+        hashIndex < records.length
+            ? hashIndex
+            : 0;
+
     state.index =
-        0;
+        selectedIndex;
 
     state.currentUrl =
         url;
@@ -2807,28 +3302,91 @@ async function loadM3U(
     state.previousUrl =
         url;
 
+    const selectedRecord =
+        records[selectedIndex];
+
     /*
-     * The M3U URL remains in Url/file, but Author and Title must describe
-     * the first actual playlist entry. This also prevents PLAY from
-     * treating the M3U URL as a single song.
+     * #N is a 1-based public row number. Internally JavaScript uses 0-based
+     * indexes, so #7 selects records[6].
      */
+    fillRecordFields(
+        selectedRecord
+    );
+
+    showRecord(
+        selectedRecord
+    );
+
+    updateSourceType(
+        selectedRecord
+    );
+
+    updateStationList();
+
+    state.index =
+        selectedIndex;
+
+    stationSelect.value =
+        String(selectedIndex);
+
     if (shouldPlay) {
 
-        await playRecord(
-            records[0]
-        );
+        /*
+         * HTTP playlist entries are not sent through the informational
+         * HTTP guard here.  Loading a playlist is allowed; playback of its
+         * selected HTTP entry waits for the dedicated real-user PLAY prompt.
+         */
+        if (isBlockedRemoteHTTP(selectedRecord.urlFileName)) {
+            state.playing = false;
+            state.paused = false;
+            stopPrimaryNoAudioTimer();
+            state.awaitingUserPlay = true;
+            showAutoplayPrompt();
+        }
+        else {
+            try {
+                await playRecord(
+                    selectedRecord
+                );
+            }
+            catch (error) {
+
+                if (
+                    error &&
+                    error.name === "NotAllowedError"
+                ) {
+                    state.playing = false;
+                    state.paused = false;
+
+                    stopPrimaryNoAudioTimer();
+
+                    state.awaitingUserPlay = true;
+                    showAutoplayPrompt();
+                }
+                else {
+                    throw error;
+                }
+            }
+        }
 
     }
-    else {
+    else if (prepareAudio) {
 
         prepareRecord(
-            records[0]
+            selectedRecord
         );
+    }
+
+    if (shouldPlay && !state.playing) {
+        state.awaitingUserPlay = true;
+        showAutoplayPrompt();
     }
 
     message(
-        `M3U playlist loaded: ${records.length} item${records.length === 1 ? "" : "s"}.`,
-        "success"
+        state.playing
+            ? `M3U playlist loaded: ${records.length} item${records.length === 1 ? "" : "s"}. Playing.`
+            : `M3U playlist loaded: ${records.length} item${records.length === 1 ? "" : "s"}. Please, CLICK PLAY.`,
+        state.playing ? "success" : "info"
     );
 
     updateDebug();
@@ -3473,9 +4031,52 @@ function prepareRecord(record) {
    PLAY RECORD
    ========================================================= */
 
-async function playRecord(record) {
+async function playRecord(record, userInitiated = false) {
 
     validate(record);
+
+    /*
+     * HTTP is guarded only for automatic/programmatic playback.
+     * An explicit PLAY action must be allowed to make the real media request.
+     */
+    if (!userInitiated && !isYouTube(record.urlFileName)) {
+        const guardDecision =
+            guardRemoteRequest(
+                record.urlFileName,
+                record
+            );
+
+        const decision =
+            guardDecision &&
+            typeof guardDecision.then === "function"
+                ? await guardDecision
+                : guardDecision;
+
+        if (
+            decision === false ||
+            decision === "pause"
+        ) {
+            return false;
+        }
+
+        if (decision === "next") {
+            const nextRecord = state.series[state.index];
+
+            if (!nextRecord || nextRecord === record) {
+                message(
+                    "No further HTTPS resource is available in this playlist.",
+                    "info"
+                );
+                return false;
+            }
+
+            /*
+             * NEXT HTTPS AVAILABLE has already advanced state.index to the
+             * next HTTPS row. Attempt that row now.
+             */
+            return await playRecord(nextRecord);
+        }
+    }
 
     /*
      * A playlist entry can itself point to another CSV/M3U.
@@ -3486,6 +4087,11 @@ async function playRecord(record) {
         isCSV(record.urlFileName)
     ) {
 
+        /*
+         * A nested CSV becomes the active series.
+         * loadCSV() selects and plays its first record.
+         * Do not restore the connector record afterward.
+         */
         await loadCSV(
             cacheBustedURL(
                 serverURL(
@@ -3502,6 +4108,10 @@ async function playRecord(record) {
         isM3U(record.urlFileName)
     ) {
 
+        /*
+         * A nested M3U becomes the active series.
+         * loadM3U() selects and plays its first record.
+         */
         await loadM3U(
             serverURL(
                 record.urlFileName
@@ -3543,7 +4153,34 @@ async function playRecord(record) {
 
     prepareRecord(record);
 
-    await audio.play();
+    try {
+        await audio.play();
+    }
+    catch (error) {
+        /*
+         * Browsers may reject programmatic autoplay when the page has not
+         * received a user gesture.  This is not a failed media source and
+         * must not enter the 30-second primary-playlist recovery loop.
+         */
+        if (
+            error &&
+            error.name === "NotAllowedError"
+        ) {
+            state.playing = false;
+            state.paused = false;
+
+            stopPrimaryNoAudioTimer();
+
+            state.awaitingUserPlay = true;
+
+            state.awaitingUserPlay = true;
+            showAutoplayPrompt();
+            updateDebug();
+            return false;
+        }
+
+        throw error;
+    }
 
     state.playing =
         true;
@@ -3556,6 +4193,8 @@ async function playRecord(record) {
     );
 
     updateDebug();
+
+    return true;
 }
 
 
@@ -3563,18 +4202,100 @@ async function playRecord(record) {
    LOAD CSV
    ========================================================= */
 
+/*
+ * Cross-origin playlist retrieval.
+ * Url/file remains the actual CSV/M3U/audio/YouTube target.
+ * Only CSV/M3U text retrieval is proxied on localhost.
+ */
+function isLocalServer() {
+  return location.hostname === "localhost" ||
+         location.hostname === "127.0.0.1" ||
+         location.hostname === "::1";
+}
+
+async function fetchPlaylist(url) {
+
+    const targetURL =
+        cacheBustedURL(
+            serverURL(url)
+        );
+
+    const target =
+        new URL(
+            targetURL,
+            document.baseURI
+        );
+
+    /*
+     * A remote playlist may be supplied as http:// even when the page is
+     * HTTPS.  The playlist itself is text, so when the same resource is
+     * available over HTTPS, use that secure URL instead of making a mixed-
+     * content request.  Individual playlist entries are checked later,
+     * before they are requested for playback.
+     */
+    let requestURL = targetURL;
+
+    if (!isLocalServer()) {
+        try {
+            const parsed = new URL(targetURL, document.baseURI);
+            if (parsed.protocol === "http:") {
+                parsed.protocol = "https:";
+                requestURL = parsed.href;
+            }
+        }
+        catch (error) {
+            throw new Error(`Invalid playlist URL: ${targetURL}`);
+        }
+    }
+
+    /*
+     * Local playlists are same-origin and must be fetched directly.
+     * Only a genuinely cross-origin HTTP(S) playlist is sent through
+     * the localhost proxy.
+     */
+    const sameOrigin =
+        target.origin ===
+        window.location.origin;
+
+    if (
+        isLocalServer() &&
+        !sameOrigin
+    ) {
+
+        const proxyURL =
+            new URL(
+                "tace-fetch.php",
+                document.baseURI
+            );
+
+        proxyURL.searchParams.set(
+            "url",
+            targetURL
+        );
+
+        return fetch(
+            proxyURL.href,
+            {
+                cache: "no-store"
+            }
+        );
+    }
+
+    return fetch(
+        requestURL,
+        {
+            cache: "no-store"
+        }
+    );
+}
+
 async function loadCSV(
     url,
-    shouldPlay = false
+    shouldPlay = false,
+    prepareAudio = true
 ) {
 
-    const response =
-        await fetch(
-            cacheBustedURL(
-                serverURL(url)
-            ),
-            { cache: "no-store" }
-        );
+    const response = await fetchPlaylist(url);
 
     if (!response.ok) {
 
@@ -3667,8 +4388,17 @@ async function loadCSV(
     state.series =
         records;
 
+    const hashIndex = getHashRowIndex();
+
+    const selectedIndex =
+        hashIndex !== null &&
+        hashIndex >= 0 &&
+        hashIndex < records.length
+            ? hashIndex
+            : 0;
+
     state.index =
-        0;
+        selectedIndex;
 
     state.currentUrl =
         url;
@@ -3676,30 +4406,146 @@ async function loadCSV(
     state.previousUrl =
         url;
 
+    const selectedRecord =
+        records[selectedIndex];
+
+    /*
+     * #N is a 1-based public row number. Internally JavaScript uses 0-based
+     * indexes, so #7 selects records[6].
+     */
+    fillRecordFields(
+        selectedRecord
+    );
+
+    showRecord(
+        selectedRecord
+    );
+
+    updateSourceType(
+        selectedRecord
+    );
+
+    updateStationList();
+
+    state.index =
+        selectedIndex;
+
+    stationSelect.value =
+        String(selectedIndex);
+
     if (shouldPlay) {
 
         /*
-         * Use the same playback dispatcher for every first item.
-         * This is important when the first item is itself a CSV/M3U.
+         * HTTP playlist entries are not sent through the informational
+         * HTTP guard here.  Loading a playlist is allowed; playback of its
+         * selected HTTP entry waits for the dedicated real-user PLAY prompt.
          */
-        await playRecord(
-            records[0]
-        );
+        if (isBlockedRemoteHTTP(selectedRecord.urlFileName)) {
+            state.playing = false;
+            state.paused = false;
+            stopPrimaryNoAudioTimer();
+            state.awaitingUserPlay = true;
+            showAutoplayPrompt();
+        }
+        else {
+            try {
+                await playRecord(
+                    selectedRecord
+                );
+            }
+            catch (error) {
+
+                if (
+                    error &&
+                    error.name === "NotAllowedError"
+                ) {
+                    state.playing = false;
+                    state.paused = false;
+
+                    stopPrimaryNoAudioTimer();
+
+                    state.awaitingUserPlay = true;
+                    showAutoplayPrompt();
+                }
+                else {
+                    throw error;
+                }
+            }
+        }
 
     }
-    else {
+    else if (prepareAudio) {
 
         prepareRecord(
-            records[0]
+            selectedRecord
         );
+    }
+
+    if (shouldPlay && !state.playing) {
+        state.awaitingUserPlay = true;
+        showAutoplayPrompt();
     }
 
     message(
-        shouldPlay
-            ? `CSV loaded: ${records.length} records and playing.`
-            : `CSV loaded: ${records.length} records. Press PLAY to start.`,
-        "success"
+        state.playing
+            ? `CSV loaded: ${records.length} records. Playing.`
+            : `CSV loaded: ${records.length} records. Please, CLICK PLAY.`,
+        state.playing ? "success" : "info"
     );
+}
+
+
+/* =========================================================
+   DIRECT YOUTUBE RECORD
+   ========================================================= */
+
+function createDirectYouTubeRecord(value) {
+
+    const videoId =
+        youtubeVideoId(value);
+
+    return {
+
+        author: "YouTube",
+
+        title: videoId || "YouTube",
+
+        urlFileName: value,
+
+        urlLyric: ""
+    };
+}
+
+
+/* Resolve the human-readable YouTube title and channel for a URL entered
+ * directly by the user. The video ID is only the technical reference; it
+ * is not used as the visible Title when YouTube metadata is available. */
+async function resolveDirectYouTubeMetadata(record) {
+
+    try {
+        const response = await fetch(
+            `https://www.youtube.com/oembed?url=${encodeURIComponent(record.urlFileName)}&format=json`
+        );
+
+        if (!response.ok) {
+            return record;
+        }
+
+        const data = await response.json();
+
+        if (data && data.title) {
+            record.title = csvSafeField(data.title);
+        }
+
+        if (data && data.author_name) {
+            record.author = csvSafeField(data.author_name);
+        }
+    }
+    catch (error) {
+        /* If oEmbed is unavailable, retain the technical fallback. */
+    }
+
+    return record;
 }
 
 
@@ -3725,20 +4571,17 @@ async function loadAction() {
             isYouTube(value)
         ) {
 
-            const record = {
+            /* A manually entered YouTube URL is a NEW source.
+             * Never inherit metadata from the previously displayed record. */
+            const record =
+                await resolveDirectYouTubeMetadata(
+                    createDirectYouTubeRecord(value)
+                );
 
-                author:
-                    author.value.trim(),
-
-                title:
-                    title.value.trim(),
-
-                urlFileName:
-                    value,
-
-                urlLyric:
-                    urlLyric.value.trim()
-            };
+            /* Clear the visible fields BEFORE any asynchronous YouTube
+             * operation can run. */
+            fillRecordFields(record);
+            updateStationList();
 
             validate(record);
 
@@ -4255,6 +5098,18 @@ function chooseLocalFile() {
 
 async function playAction() {
 
+    /* Explicit user PLAY for the currently selected HTTP playlist item. */
+    if (
+        state.awaitingUserPlay &&
+        state.index !== null &&
+        state.series[state.index]
+    ) {
+        await playFromAutoplayPrompt();
+        return;
+    }
+
+    state.awaitingUserPlay = false;
+
     pauseCheckbox.checked = false;
 
     try {
@@ -4318,7 +5173,8 @@ async function playAction() {
                     await playRecord(
                         state.series[
                             state.index
-                        ]
+                        ],
+                        true
                     );
 
                     message(
@@ -4358,7 +5214,8 @@ async function playAction() {
                     "";
 
                 await playRecord(
-                    records[0]
+                    records[0],
+                    true
                 );
 
                 return;
@@ -4379,7 +5236,8 @@ async function playAction() {
                     loadedRecordIndex;
 
                 await playRecord(
-                    state.series[state.index]
+                    state.series[state.index],
+                    true
                 );
 
                 message(
@@ -4412,7 +5270,8 @@ async function playAction() {
                 }
 
                 await playRecord(
-                    state.series[state.index]
+                    state.series[state.index],
+                    true
                 );
 
                 message(
@@ -4428,20 +5287,15 @@ async function playAction() {
                 isYouTube(userValue)
             ) {
 
-                const record = {
+                /* PLAY on a manually entered YouTube URL follows the same
+                 * rule as LOAD: it is a new source, not the previous record. */
+                const record =
+                    await resolveDirectYouTubeMetadata(
+                        createDirectYouTubeRecord(userValue)
+                    );
 
-                    author:
-                        author.value.trim(),
-
-                    title:
-                        title.value.trim(),
-
-                    urlFileName:
-                        userValue,
-
-                    urlLyric:
-                        urlLyric.value.trim()
-                };
+                fillRecordFields(record);
+                updateStationList();
 
                 validate(record);
 
@@ -4461,7 +5315,8 @@ async function playAction() {
                     userValue;
 
                 await playRecord(
-                    record
+                    record,
+                    true
                 );
 
                 return;
@@ -4507,7 +5362,8 @@ async function playAction() {
                     userValue;
 
                 await playRecord(
-                    record
+                    record,
+                    true
                 );
 
                 return;
@@ -4564,7 +5420,8 @@ async function playAction() {
                 userValue;
 
             await playRecord(
-                record
+                record,
+                true
             );
 
             return;
@@ -4588,7 +5445,8 @@ async function playAction() {
                     0;
 
                 await playRecord(
-                    state.series[0]
+                    state.series[0],
+                    true
                 );
 
                 message(
@@ -4619,7 +5477,8 @@ async function playAction() {
             await playRecord(
                 state.series[
                     state.index
-                ]
+                ],
+                true
             );
 
             message(
@@ -4643,7 +5502,8 @@ async function playAction() {
             await playRecord(
                 state.series[
                     state.index
-                ]
+                ],
+                true
             );
 
             message(
@@ -4787,6 +5647,7 @@ stationSelect.addEventListener(
             return;
         }
 
+        ++playAttemptGeneration;
         state.index =
             index;
 
@@ -4814,41 +5675,134 @@ stationSelect.addEventListener(
         state.paused =
             false;
 
-        if (autoplayCheckbox.checked) {
+        /*
+         * A new row selection starts a new HTTP-guard decision.
+         */
+        clearHTTPGuard();
 
-            playRecord(record).catch(error => {
-                if (error.name === "NotAllowedError") {
+        hideAutoplayPrompt();
+        stopPrimaryNoAudioTimer();
+        stopMetadataMonitor();
+
+        if (audio) {
+            audio.pause();
+        }
+
+        if (youtubePlayer && typeof youtubePlayer.stopVideo === "function") {
+            youtubePlayer.stopVideo();
+        }
+
+        /*
+         * Check the selected record BEFORE any playback preparation.
+         * Use the record's actual URL directly here.  This is deliberately
+         * explicit because a selected HTTP station must always open the
+         * HTTP guard on a remote HTTPS page.
+         */
+        let selectedProtocol = "";
+
+        try {
+            selectedProtocol =
+                new URL(
+                    String(record.urlFileName || "").trim(),
+                    document.baseURI
+                ).protocol.toLowerCase();
+        }
+        catch (error) {
+            selectedProtocol = "";
+        }
+
+        if (
+            location.protocol === "https:" &&
+            selectedProtocol === "http:" &&
+            !isLocalServer()
+        ) {
+            /*
+             * Keep the HTTP information in the message box, but also expose
+             * the same real-user PLAY prompt used by the direct URL path.
+             * The PLAY prompt deliberately bypasses the informational guard
+             * when the user explicitly clicks PLAY.
+             */
+            /*
+             * The HTTP explanation is useful only as a fallback.  For a
+             * playlist selection the user already has an explicit PLAY
+             * action available, so do not present two competing messages.
+             */
+            clearHTTPGuard();
+            state.awaitingUserPlay = true;
+            hideMessageBox();
+
+            
+            showAutoplayPrompt();
+
+            updateDebug();
+            return;
+        }
+
+        const guardDecision =
+            !isYouTube(record.urlFileName)
+                ? guardRemoteRequest(
+                    record.urlFileName,
+                    record
+                )
+                : true;
+
+        Promise.resolve(guardDecision).then(decision => {
+
+            if (decision === "pause") {
+                return;
+            }
+
+            if (decision === "next") {
+                const nextRecord =
+                    state.series[state.index];
+
+                if (!nextRecord) {
                     message(
-                        "Audio source loaded. Click PLAY to start.",
+                        "No further HTTPS resource is available in this playlist.",
                         "info"
                     );
                     return;
                 }
 
-                message(
-                    `Audio source playback failed:\n${error.message}`,
-                    "error"
-                );
-            });
+                return playRecord(nextRecord);
+            }
 
-            message(
-                `Audio source loaded: ${record.title}.`,
-                "success"
-            );
+            if (autoplayCheckbox.checked) {
+                return playRecord(record).catch(error => {
+                    if (error.name === "NotAllowedError") {
+                        message(
+                            "Audio source loaded. Click PLAY to start.",
+                            "info"
+                        );
+                        return;
+                    }
 
-        } else {
+                    message(
+                        `Audio source playback failed:\n${error.message}`,
+                        "error"
+                    );
+                });
+            }
 
-            prepareRecord(
-                record
-            );
+            prepareRecord(record);
 
             message(
                 `Audio source loaded: ${record.title}. Press PLAY to start.`,
                 "success"
             );
-        }
 
-        updateDebug();
+            updateDebug();
+
+        }).catch(error => {
+            message(
+                `Audio source playback failed:\n${error.message}`,
+                "error"
+            );
+            updateDebug();
+        });
+
+        return;
+
     }
 );
 
@@ -4867,31 +5821,75 @@ youtubePlaylistSelect.addEventListener(
                 10
             );
 
-        const playlistInfo =
-            youtubePlaylistInfo(
-                state.currentUrl
-            );
-
         if (
-            !playlistInfo ||
-            !youtubePlayer
+            !youtubePlayer ||
+            !activeSecondaryPlaylist ||
+            youtubePlaylistSelect.disabled
         ) {
 
             return;
         }
 
-        youtubePlayer.loadPlaylist({
-            list:
-                playlistInfo.list,
+        const record =
+            activeSecondaryPlaylist.records?.[index];
 
-            index
-        });
+        if (!record) {
+            return;
+        }
 
-        activeSecondaryPlaylist.index = index;
+        activeSecondaryPlaylist.index =
+            index;
+
+        youtubePlaylistSelect.value =
+            String(index);
+
+        /*
+         * Secondary playlist rows are normalized records.
+         * Their URLs intentionally contain only the YouTube video ID;
+         * playlist identity and position remain in activeSecondaryPlaylist.
+         */
+        const secondaryUrl =
+            normalizeYouTubeUrl(
+                record.urlFileName
+            );
+
+        record.urlFileName =
+            secondaryUrl;
+
+        state.currentUrl =
+            secondaryUrl;
+
+        state.previousUrl =
+            secondaryUrl;
+
+        urlFileName.value =
+            secondaryUrl;
+
+        author.value =
+            record.author || "YouTube";
+
+        title.value =
+            record.title || `YouTube item ${index + 1}`;
+
+        nowPlayingText.textContent =
+            `${record.author} — ${record.title} — ${secondaryUrl}`;
 
         if (autoplayCheckbox.checked) {
-            youtubePlayer.playVideo();
-            startSecondaryNoAudioTimer();
+
+            youtubePlayer.playVideoAt(
+                index
+            );
+
+            startSecondaryNoAudioTimer(
+                index
+            );
+
+        }
+        else {
+
+            youtubePlayer.cueVideoAt(
+                index
+            );
         }
 
         message(
@@ -4900,6 +5898,8 @@ youtubePlaylistSelect.addEventListener(
                 : `YouTube playlist item ${index + 1} loaded.`,
             "success"
         );
+
+        updateDebug();
     }
 );
 
@@ -5062,9 +6062,14 @@ async function playNextLoadedRecord() {
 
     updateStationList();
 
-    await playRecord(
-        nextRecord
-    );
+    const started =
+        await playRecord(
+            nextRecord
+        );
+
+    if (!started) {
+        return false;
+    }
 
     message(
         `Playing item ${nextIndex + 1} of ${records.length}.`,
@@ -5090,18 +6095,16 @@ async function saveAction() {
         await ensureDB();
 
         if (
-            saveSongCheckbox.checked &&
-            state.index !== null &&
-            state.series[
-                state.index
-            ]
+            saveSongCheckbox.checked
         ) {
 
+            /*
+             * SAVE is defined by the visible front-page record.
+             * Never merge in state.series[state.index], because that may
+             * refer to a resolved audio/video item rather than the CSV
+             * item displayed to the user.
+             */
             const currentRecord = {
-
-                ...state.series[
-                    state.index
-                ],
 
                 author:
                     csvSafeField(
@@ -5159,6 +6162,35 @@ async function saveAction() {
 
             message(
                 "Current song saved to IndexedDB.",
+                "success"
+            );
+
+            return;
+        }
+
+
+        /* RESOLVED SECONDARY YOUTUBE PLAYLIST */
+
+        const secondaryRecords =
+            getSecondaryPlaylistRecords();
+
+        if (secondaryRecords.length) {
+
+            let saved = 0;
+
+            for (const record of secondaryRecords) {
+
+                if (
+                    !await recordExists(record)
+                ) {
+
+                    await saveRecord(record);
+                    saved++;
+                }
+            }
+
+            message(
+                `Secondary YouTube playlist saved.\nNew records: ${saved}`,
                 "success"
             );
 
@@ -5578,12 +6610,18 @@ async function deleteDBAction() {
 
     await ensureDB();
 
-    stopAction();
-
+    /*
+     * DELETE DB is a persistence operation only.
+     * Do not call stopAction(): the current in-memory playlist, selected
+     * record, audio element, and visible fields must remain untouched.
+     * Playback may therefore continue while IndexedDB is emptied.
+     */
     message(
-        "IndexedDB deleted. All records removed.",
+        "IndexedDB deleted. All records removed. Current playback and controls were kept.",
         "success"
     );
+
+    updateDebug();
 }
 
 
@@ -6084,11 +7122,19 @@ audio.addEventListener(
             state.series.length > 1;
 
         if (isPrimaryPlaylist) {
+
+            if (state.awaitingUserPlay) {
+                stopPrimaryNoAudioTimer();
+                return;
+            }
+
             startPrimaryNoAudioTimer();
+
             message(
                 "Primary item unavailable; trying again for 30 seconds.",
                 "info"
             );
+
             return;
         }
 
@@ -6419,7 +7465,118 @@ function getSourceFromURLParameter() {
    ========================================================= */
 
 
+
+function showAutoplayPrompt() {
+    hideMessageBox();
+
+    const prompt =
+        document.getElementById("autoplayPrompt");
+
+    if (!prompt) {
+        return;
+    }
+
+    prompt.style.display = "flex";
+}
+function hideAutoplayPrompt() {
+    const prompt = document.getElementById("autoplayPrompt");
+
+    if (prompt) {
+        prompt.style.display = "none";
+    }
+}
+
+async function playFromAutoplayPrompt() {
+    const record = state.series[state.index];
+    const attemptGeneration = ++playAttemptGeneration;
+
+    if (!record) {
+        return;
+    }
+
+    try {
+        /* This click is a trusted user gesture; bypass the automatic HTTP guard. */
+        prepareRecord(record);
+        await audio.play();
+
+        /* CANCEL may have invalidated this asynchronous attempt. */
+        if (attemptGeneration !== playAttemptGeneration) {
+            return;
+        }
+
+        state.playing = true;
+        state.paused = false;
+        state.awaitingUserPlay = false;
+
+        clearHTTPGuard();
+        hideAutoplayPrompt();
+        showMessageBox();
+
+        message(
+            "Playback started.",
+            "success"
+        );
+
+        rememberLastPlayback(record);
+        updateDebug();
+    }
+    catch (error) {
+        if (attemptGeneration !== playAttemptGeneration) {
+            return;
+        }
+
+        state.playing = false;
+        state.paused = false;
+        state.awaitingUserPlay = true;
+        message(
+            `PLAY failed:\n${error.message}`,
+            "error"
+        );
+
+        updateDebug();
+        console.error("PLAY button playback failed:", error);
+    }
+}
+
+const autoplayPlayButton =
+    document.getElementById("autoplayPlayButton");
+
+/* Cancel the pending PLAY prompt and return control to the application. */
+const autoplayCancelButton =
+    document.getElementById("autoplayCancelButton");
+
+if (autoplayCancelButton) {
+    autoplayCancelButton.onclick = function() {
+        ++playAttemptGeneration;
+        state.awaitingUserPlay = false;
+        clearHTTPGuard();
+        hideAutoplayPrompt();
+        showMessageBox();
+        stopPrimaryNoAudioTimer();
+        stopMetadataMonitor();
+
+        if (audio) {
+            try { audio.pause(); } catch (error) {}
+        }
+
+        state.playing = false;
+        state.paused = true;
+        message(
+            "Playback cancelled. Application controls are available.",
+            "info"
+        );
+        updateDebug();
+    };
+}
+
+if (autoplayPlayButton) {
+    autoplayPlayButton.onclick =
+        playFromAutoplayPrompt;
+}
+
 async function initialize() {
+
+    state.initializing = true;
 
     try {
 
@@ -6435,11 +7592,50 @@ async function initialize() {
 
         if (urlSource !== null) {
 
+            state.awaitingUserPlay = false;
+
+            /*
+             * A playlist source is loaded through the normal playlist
+             * path. This makes the first CSV/M3U item the authoritative
+             * front-page record instead of leaving the playlist URL in
+             * the form as though it were the media item.
+             *
+             * Direct audio/video/stream sources have no CSV metadata, so
+             * for those sources the supplied URL remains in Url/file.
+             */
+            if (isCSV(urlSource)) {
+
+                await loadCSV(
+                    urlSource,
+                    true,
+                    true
+                );
+
+                stopPrimaryNoAudioTimer();
+
+                updateDebug();
+                return;
+            }
+
+            if (isM3U(urlSource)) {
+
+                await loadM3U(
+                    serverURL(urlSource),
+                    true,
+                    true
+                );
+
+                stopPrimaryNoAudioTimer();
+
+                updateDebug();
+                return;
+            }
+
             urlFileName.value =
                 urlSource;
 
             message(
-                `URL source selected: ${urlSource}`
+                `Click the Play button for the selected URL source: ${urlSource}`
             );
 
             updateDebug();
@@ -6471,7 +7667,8 @@ async function initialize() {
 
             await loadCSV(
                 DEFAULT_PLAYLIST_URL,
-                autoplayCheckbox.checked
+                false,
+                false
             );
 
             updateDebug();
@@ -6530,6 +7727,12 @@ async function initialize() {
         repairDbBtn.style.display =
             "inline-block";
     }
+    finally {
+
+        state.initializing = false;
+
+        stopPrimaryNoAudioTimer();
+    }
 
     updateDebug();
 
@@ -6569,4 +7772,25 @@ window.addEventListener(
     }
 );
 
-</script></body></html>
+</script>
+
+
+<script>
+function toggleShifts() {
+  // 1. Get both div elements by their IDs
+  const col1 = document.getElementById('shiftCol1');
+  const col2 = document.getElementById('shiftCol2');
+
+  // 2. Check if the first column is currently visible
+  if (col1.style.display === 'none') {
+    col1.style.display = 'block';  // Show Column 1
+    col2.style.display = 'none';   // Hide Column 2
+  } else {
+    col1.style.display = 'none';   // Hide Column 1
+    col2.style.display = 'block';  // Show Column 2
+  }
+}
+</script>
+
+
+</body></html>

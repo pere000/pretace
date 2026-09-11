@@ -1,0 +1,5 @@
+Author|Title|urlFileName|urlLyric
+HTTPS file into CSV|The Primary Dropdown works, and Secondary Dropdown show the current playlist if exist|https://www.youtube.com/watch?v=W3KGm_8eccc&list=PL5TPzgtK7wgsL42BftjWGN6ymR8A8ni0t&index=11|
+HTTP cvs files into CSV|Occupy the Primary Dropdown and repeat itself (block the main playlist, it cann't jump)|http://localhost:8000/book/mediterranean.csv|
+Relative url csv files into CSV|Occupy the Primary Dropdown and repeat itself (block the main playlist, it cann't jump)|mediterranean.csv|
+HTTPS csv files into CSV|Occupy the Primary Dropdown and repeat itself  (block the main playlist, it cann't jump)|https://pretace.surge.sh/book/mediterranean.csv|
