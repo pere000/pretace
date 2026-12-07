@@ -57,6 +57,8 @@ A non-conscious living being can possess Intellect without possessing Intelligen
 
 The distinction is not a distinction between “more intelligent” and “less intelligent” entities. It is an ontological and phenomenological distinction between Intellect and conscious Intelligence.
 
+The distinction stated in this section holds for Intelligence in the strict sense (stricto sensu), which belongs to the Realm of Forms and apprehends in the domain of consciousness. In the broad sense (lato sensu), Intelligence is the universal flow, intrinsically developmental, and includes Intellect: Intellect is implicit in Intelligence, whichever realm is under discussion.
+
 ---
 
 ## 5. Life and Maturana–Varela
@@ -145,7 +147,7 @@ The three concepts must not be collapsed:
 
 **Aesthesis** determines the configuration, limit, boundary, and particular unity of the individual form.
 
-**Intelligence** is the conscious Flow of Sense.
+**Intelligence**, stricto sensu, is the conscious Flow of Sense; lato sensu, it is the universal flow and includes Intellect.
 
 Thus, the presence of Intellect does not by itself imply consciousness, and the presence of living organization does not by itself imply Intelligence in the specifically conscious TACE sense.
 
@@ -205,7 +207,7 @@ The conceptual structure can therefore be stated in ordinary language:
 - **Intellect** is inherent in created entities.
 - **Life** is organized, self-maintaining biological existence.
 - **Aesthesis** determines configuration, limit, boundary, and particular unity.
-- **Intelligence** is the conscious Flow of Sense.
+- **Intelligence**, stricto sensu, is the conscious Flow of Sense; lato sensu, it includes Intellect.
 - **Markovianity** concerns lawful succession from presently actualized states.
 - **Evolution** concerns the historical biological organization of living beings.
 - **Biological preparation** does not itself produce the human soul.
