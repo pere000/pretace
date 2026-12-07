@@ -93,7 +93,7 @@ Form|The actuality of a thing, its principle of determination, what makes a thin
 Formal_Cause|The determining principle by which a being is what it is.
 Forms|Forms can be subsistent or structural.
 Good|That which is desirable insofar as it perfects a being according to its nature.
-Intellect|The domain-neutral name of the Sense of Flow. Intellect is inherent in created entities and always operative in both the Realm of Forms and the Physical Realm. It names the Sense of Flow without excluding that it is also the Flow with Sense, and it does not apprehend: apprehension belongs to Intelligence stricto sensu in the domain of consciousness. Intelligence lato sensu includes Intellect.
+Intellect|The domain-neutral name of the Sense of Flow. Intellect is inherent in created entities and always operative in both the Realm of Forms and the Physical Realm. It names the Sense of Flow without excluding that it is also the Flow with Sense, and it does not apprehend: apprehension belongs to Intelligence stricto sensu in the domain of consciousness. Intelligence lato sensu includes Intellect. It operates through the Aesthesis tetrahedron; Aesthesis is the Sense of Flow as constitutive principle.
 Intelligence|Power by which intelligible truth is apprehended.
 Material_Cause|The receptive principle from which a corporeal substance is constituted.
 Matter|The receptive principle of corporeal beings which, together with form, constitutes material substances.
