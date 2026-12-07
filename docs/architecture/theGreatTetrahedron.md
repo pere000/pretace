@@ -23,7 +23,7 @@
 
         Prime Potential Structural Possibilities
 Intelligence contributes lawful organization
-(Universal Appetitivity, Aesthesis, Unicity, Intelligibility: G-Intellect)
+(Universal Appetitivity, Aesthesis, Unicity, Intelligibility: G-Intelligibility)
 Subject contributes conscious participation
 (Appetite to Observe, Reflexivity, Intentionality, Cognitio: G-Consciousness)
 Universal Operator contributes admissible physical constitution
@@ -36,7 +36,7 @@ Non-Volitive Agent contributes self-regulating directedness.          ... NEW (1
 
     | Constitutional Form    | Gravity Center    | Domain                                                  | Substance   |
     | ---------------------- | ----------------- | ------------------------------------------------------- | ----------- |
-    | **Intelligence**       | **G-Intellect**     | Lawful organization and apprehension of intelligibility | —           |
+    | **Intelligence**       | **G-Intelligibility**     | Lawful organization and apprehension of intelligibility | —           |
     | **Subject**            | **G-Consciousness** | Experience and intentional participation                | **Subject** |
     | **Universal Operator** | **G-Geometry**      | Admissible formal constitutionality                     | **Matrix**  |
     | **Agency**             | **G-Recursiveness** | Self-regulating directed organization                   | **Agent**   |
@@ -44,7 +44,7 @@ Non-Volitive Agent contributes self-regulating directedness.          ... NEW (1
 
                                             Gravity Center  \ / Mode of Reality
                                         | -----------------  | ----------------  ┐
-                                        | **G-Intellect**    | Constructing      |
+                                        | **G-Intelligibility**    | Constructing      |
                                         | **G-Consciousness**| Experiencing      ├──► ARETE
                                         | **G-Geometry**     | Constituting      |
                                         | **G-Recursiveness**| Knowing (Mat-Var) ┘
@@ -396,7 +396,7 @@ Non-Volitive Agent contributes self-regulating directedness.          ... NEW (1
     Cognitio: the principle of a structural form to integrate and organize determinate information into a coherent representation of itself and its environment.
     Non-Volitive Reflexive Agent
         ▼
-    Constitutional Structure: Autopoiesis, Recursivity, Directedness, Cognitio: G-Recursiveness, plus G-Intellect
+    Constitutional Structure: Autopoiesis, Recursivity, Directedness, Cognitio: G-Recursiveness, plus G-Intelligibility
             │
             ├── Intelligence
             │     → lawful organization
