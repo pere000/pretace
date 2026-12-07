@@ -135,6 +135,8 @@ Its structural role is complementary to Intelligence:
 
 These expressions describe complementary principles rather than identical concepts.
 
+Aesthesis is the Sense of Flow as constitutive principle. Intellect (section 10) is the same Sense of Flow named domain-neutrally, as it operates in created entities through the Aesthesis tetrahedron.
+
 Aesthesis provides the determinate unity through which Intelligence can operate. Intelligence can transform determinations and thereby produce new determinate configurations that subsequently require preservation as new unities.
 
 ---
@@ -143,7 +145,7 @@ Aesthesis provides the determinate unity through which Intelligence can operate.
 
 The three concepts must not be collapsed:
 
-**Intellect** is the continuos Sense of Flow and it is universal to created entities.
+**Intellect** is the Sense of Flow named domain-neutrally: the Sense of Flow as it operates in created entities, conscious and non-conscious alike, through the Aesthesis tetrahedron. It is universal to created entities.
 
 **Aesthesis** determines the configuration, limit, boundary, and particular unity of the individual form.
 
