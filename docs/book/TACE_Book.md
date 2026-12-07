@@ -1,3 +1,5 @@
+> **Terminology note.** In this Book, lowercase "intellect" is used in the classical sense of the faculty of apprehension, as in the traditional definition of truth and in the relation between intellect and will. In the technical vocabulary of TACE, apprehension belongs to Intelligence stricto sensu in the domain of consciousness, and Intellect names the Sense of Flow, which is domain-neutral and does not apprehend (see the Discovery Record, sections 3, 4 and 10, and the glossary). Where the two usages differ, the technical definitions govern.
+
 # **Part I**
 ### **The Architecture of Reality**
 <br><br>
