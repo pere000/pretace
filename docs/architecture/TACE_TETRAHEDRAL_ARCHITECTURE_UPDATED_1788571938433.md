@@ -296,7 +296,7 @@ subsistent conscious substance.
 A Structural Formal Substance is distinct from a mere possibility and from a
 Subsistent Formal Substance.
 
-A dog, for example, is not a Subsistent Formal Substance. An angel is.
+A dog, for example, is not a Subsistent Formal Substance. An angel is. A dog is a Structural Form. A Structural Form has two aspects: its structural core, which is the determinate form as instantiated by the Q-Form, is not contingent and gives the identity of the kind (a dog, not a cat); its casual accidents are the contingent relations of the entity at a node, which are peripheral and mutable (this dog, here and now).
 
 Structural forms and subsistent formal substances SHALL remain disjoint categories.
 

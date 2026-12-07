@@ -319,7 +319,7 @@ Two fundamental participation modes are distinguished:
 - **Formally Transparent Participation:** the Q-substrate contributes no topological, physical, ontological, or epistemological obstruction to the instantiated Form.
 - **Topologically Organized Participation:** the instantiated Form participates through organized Q-Substances with spatial, temporal, and physical organization.
 
-A **Structural Formal Substance** is distinct from a mere possibility and from a Subsistent Formal Substance. A dog is given as an example of a Structural Formal Substance rather than a Subsistent Formal Substance; an angel is a Subsistent Formal Substance. Structural Forms and Subsistent Formal Substances must remain disjoint.
+A **Structural Formal Substance** is distinct from a mere possibility and from a Subsistent Formal Substance. A dog is given as an example of a Structural Formal Substance rather than a Subsistent Formal Substance; an angel is a Subsistent Formal Substance. Structural Forms and Subsistent Formal Substances must remain disjoint. A Structural Form has a structural core, the determinate form as instantiated, which is non-contingent and gives the identity of the kind, and casual accidents, the contingent relations at a node, which are peripheral and mutable.
 
 The older axioms state that conscious intentional invocation can lawfully substantiate structural formal substances, so intentional participation has genuine ontological efficacy. This is an architectural claim in the living-axioms document; its acceptance status should be checked independently when used as more than source description.
 
