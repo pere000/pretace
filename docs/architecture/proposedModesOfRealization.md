@@ -27,6 +27,8 @@ The Matrix is not identified with space-time or with space-time-gravity. It rema
 
 ## 4. The Silver Bridge across modes of realization
 
+In short: the Silver Bridge is the universal principle of ontological mediation that preserves one isomorphic correspondence between the objective mathematical order, in the Realm of Forms and in the Physical Realm, and the intentional semantic order of Consciousness.
+
 The Silver Bridge is the universal onto-epistemological isomorphic principle of Creation. It preserves one lawful correspondence across the whole span from the determinate form of a physical entity, as instantiated by the Q-Form at actualization, to the content grasped in Consciousness. The span is a continuity of mediation, not degrees of reality or stages in a sequence, and the correspondence holds simultaneously, as the canonical definition states.
 
 The Silver Bridge does not actualize and does not generate Meaning. In its intentional modes (SB-IDO and SB-IEO) it makes the lawful significance of entities available to Consciousness through Intelligence. Its non-intentional mode (SB-NAO) is the physical end of the same continuity. The perceptual interfaces of conscious beings, which may differ by species, belong to the conscious end of this continuity. They do not replace it, and no species' perception is the universal measure of reality.
