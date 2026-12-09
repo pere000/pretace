@@ -56,6 +56,9 @@ The author's statements:
 - One serpent lies in the neuropsyche domain (quantum patterns subdomain). The other lies in the consciousness domain (subconscious subdomain). The stem is the Silver Bridge subdomain (Matrix domain). The stem is the Silver Bridge as the Matrix-side principle of mediation, and its correspondence reaches Consciousness through the crossings of the serpents.
 - Recall depends on techniques, such as hypnosis, and the technique-assisted route depends on the memory model.
 - Dreaming can be entirely subconscious, partly conscious, or lucid.
+- Experience is a conscious phenomenon. An entirely subconscious dream is not experienced while it occurs; a partly conscious dream is experienced in part, and a lucid dream is experienced.
+- The memory quantum pattern belongs to the physical boundary of the subject or human person.
+- Whether anything of the conscious retention outlasts death belongs to theology, spirituality and mysticism, not to the metaphysical architecture (Architectural Axioms, section 28). The architecture limits itself to this: the memory quantum pattern belongs to the physical boundary of the person, and the conscious retention belongs to Consciousness. Across many cultures, a consensus is reported that something called sanctity and glory remains attached to souls and may take part in their reincarnation or resurrection. This is noted as a cultural and theological claim and is not a statement of the architecture.
 
         CONSCIOUSNESS domain: subconscious subdomain (serpent 2)
                \     |     /
@@ -75,10 +78,10 @@ The author's statements:
 
 Proposed, awaiting acceptance:
 
-- Memory model: memory has two aspects. The neuropsychic trace (serpent 1) is what the neuropsychic state keeps as a quantum pattern. The conscious retention (serpent 2) is the content retained by Consciousness as subconscious content. Recall is their re-articulation through the limbo, at the crossings.
+- Memory model: memory has two aspects. The neuropsychic trace (serpent 1) is the memory quantum pattern, which belongs to the physical boundary of the subject or human person (the quantum-field organization). The conscious retention (serpent 2) is the content retained by Consciousness as subconscious content. Recall is their re-articulation through the limbo, at the crossings.
+- The two serpents correspond to the two co-principles of the human being: serpent 1 to the quantum-field organization (the body side) and serpent 2 to the soul side (Consciousness), with the Silver Bridge as the stem between them. This is an inference.
 - Recall techniques act on attention and return retained content to the limbo. Unretained content cannot be recalled by any technique. A technique can also set off subconscious construction, whose result is not retrieval of retained content. Which serpent a technique reaches depends on the memory model: a technique acting through attention reaches the subconscious serpent, and a cue arriving through sensory reception reaches the neuropsychic serpent.
 - In a partly conscious dream, Consciousness takes part in some of the content and the rest remains subconscious. No separate term such as semiconscious is needed.
-- An entirely subconscious dream is not experienced while it occurs, because Actual Qualia are consciously experienced contents (Glossary). A partly conscious dream is experienced in part, and a lucid dream is experienced.
 - A dream is constructed from retained content and not from new signals, so the test of a candidate sign against the actual world construct is relaxed; a lucid dream restores part of it. This is an inference.
 - Lucid dreaming involves reflexive awareness of one's own state, which is the case for a defined term for apperception.
 
@@ -94,3 +97,4 @@ Proposed, awaiting acceptance:
 - Partly conscious dreaming: how the conscious and the subconscious parts of a dream are related, and what determines the degree of participation of Consciousness.
 - Memory model: how the neuropsychic trace and the conscious retention are related, and what each keeps.
 - Caduceus: which structure the crossings of the serpents correspond to, and how the stem, the Silver Bridge as the Matrix-side principle of mediation, is reconciled with the canonical definition, which makes it the principle interlocking the Matrix's objective order with the semantic order of Consciousness.
+- Retention after death: whether anything of the conscious retention outlasts death is a theological, spiritual and mystical question, outside the metaphysical architecture.
