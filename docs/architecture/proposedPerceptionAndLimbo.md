@@ -17,6 +17,7 @@ Status: proposed working notes, not canonical. Where this document differs from 
        |
        v retained by Consciousness
     SUBCONSCIOUS content (retained, not comprehended, not yet knowledge)
+       retained content may take part in what is constructed subconsciously (e.g. dreaming)
        |-- 1. taken into the consciousness construct   (appropriate)
        |-- 2. sent to Null (rejected; a candidate to complete annihilation; if not
        |        completely annihilated it remains as unresolved experiences or contents)
@@ -31,6 +32,8 @@ Status: proposed working notes, not canonical. Where this document differs from 
 - What is attended becomes content of the preconscious: entities held by Intelligence. Their sub-domain is the limbo between the neuropsyche domain and the consciousness domain, and while they are attended they shift between both domains.
 - An entity retained by Consciousness becomes subconscious content. It is not comprehended and does not yet constitute knowledge. It can be taken into the consciousness construct, sent to Null, resent to the neuropsyche for further data, or returned to the limbo.
 - Null is a rejection and a candidate to complete annihilation. If a rejected content is not completely annihilated, it remains as unresolved experiences or contents, which could cause psychological and psychiatric problems.
+- Retained subconscious content can belong to what is being constructed subconsciously; dreaming processes can use that content.
+- Content that is attended but not retained cannot be recalled, and content that was never attended is not retained either. Such content can only be re-acquired as new data. Depending on the world construct reached, the subject can request further data, by appetite (from the neuropsyche, and through attention, observation, documentation and investigation, which lead the Matrix to actualize new instances), or desist, which is a choice of Consciousness (Volition).
 - The preconscious and the subconscious belong to the unconscious.
 - Before appropriation, what Intelligence holds is a candidate sign and not yet Meaning, because Meaning arises within Consciousness (Tetrahedral Architecture, section 27). The three verbs appropriate, modify and reject are those of Architectural Axioms, section 18.
 
@@ -47,7 +50,8 @@ A dedicated tetrahedron for Appetite, within which attention is cultivated, is p
 
 ## 5. Open points
 
-- Recall: whether content that was never attended can be recalled later. In this picture only attended content is retained.
+- Subconscious construction: the relation of subconscious construction and dreaming to the Experienced Reality constituted by Consciousness, and whether dream content is conscious or subconscious.
+- Re-acquisition: whether unretained content leaves a trace in the neuropsychic state, given that the neuropsychic succession is Markovian.
 - Unresolved contents: what completes the annihilation of a rejected content, how unresolved contents are resolved, and their relation to the subconscious. Freud's distinction between the preconscious and the unconscious proper, and his notion of repression, are contrasts only.
 - Psychological and psychiatric problems: this is the author's hypothesis about unresolved contents; it is not a clinical claim of the canonical architecture.
 - Retention: Consciousness retains content that it does not comprehend; the nature of this retention is not yet defined.
