@@ -208,9 +208,9 @@ The Being Tetrahedron expresses how possible beings become determinate beings an
 
 ### 5.5 Matrix Tetrahedron
 
-- Vertices: Operativity, Universal, Transformative, Mathematical.
-- Center: G-Communicative.
-- Meaning: universal mathematical operativity and transformation, with communicability as constitutional center.
+- Vertices: Operativity, Universality, Transformativity, Mathematicity.
+- Center: G-Admissibility.
+- Meaning: universal mathematical operativity and transformation, with admissibility as constitutional center.
 
 ### 5.6 Consciousness Tetrahedron
 

@@ -196,15 +196,15 @@ continuous lawful succession in the flow of shifts.
 
 Vertices:
 - Operativity
-- Universal
-- Transformative
-- Mathematical
+- Universality
+- Transformativity
+- Mathematicity
 
 Center:
-- G-Communicative
+- G-Admissibility
 
 This tetrahedron expresses the Matrix as universal mathematical operativity
-and transformation, with communicability as its gravitational constitutional
+and transformation, with admissibility as its gravitational constitutional
 center.
 
 ## 15. Consciousness Tetrahedron
