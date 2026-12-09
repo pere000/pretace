@@ -1,6 +1,6 @@
 # Proposed working notes: perception, attention and the limbo between neuropsyche and consciousness
 
-Status: proposed working notes, not canonical. Where this document differs from the canonical files (the Philosophical Constitution, the Semantic Constitution, the Tetrahedral Architecture and the Architectural Axioms, all UPDATED_1788571938433), the canonical files govern (Canonical Governance, section 32). A statement here becomes canonical only through explicit acceptance by the author and maintainer. Sections 1 and 2 record the picture formulated by the author. Section 3 and section 4 are proposals awaiting acceptance. Section 5 lists open points. Other open points remain in proposedModesOfRealization.md, section 5.
+Status: proposed working notes, not canonical. Where this document differs from the canonical files (the Philosophical Constitution, the Semantic Constitution, the Tetrahedral Architecture and the Architectural Axioms, all UPDATED_1788571938433), the canonical files govern (Canonical Governance, section 32). A statement here becomes canonical only through explicit acceptance by the author and maintainer. Sections 1, 2 and 5 record the picture formulated by the author, and section 5 separates its proposals awaiting acceptance. Section 3 and section 4 are proposals awaiting acceptance. Section 6 lists open points. Other open points remain in proposedModesOfRealization.md, section 5.
 
 ## 1. The flow from sensory reception to conscious knowledge
 
@@ -48,12 +48,49 @@ Status: proposed working notes, not canonical. Where this document differs from 
 
 A dedicated tetrahedron for Appetite, within which attention is cultivated, is proposed by the author. Its vertices, edges and center are not yet formulated, and it needs the Tetrahedral Revision Rule. Appetite has three senses to keep distinct: appetite as wish (the Consciousness and Subject structures), the constitutional appetite of Intelligence lato sensu, and appetite as attention.
 
-## 5. Open points
+## 5. The limbo as a caduceus, memory and dreaming
 
-- Subconscious construction: the relation of subconscious construction and dreaming to the Experienced Reality constituted by Consciousness, and whether dream content is conscious or subconscious.
+The author's statements:
+
+- The limbo is the boundary between Consciousness and the Silver Bridge. Its structure can be visualized as a caduceus: two serpents coiled around a central axis.
+- One serpent lies in the neuropsyche domain (quantum patterns subdomain). The other lies in the consciousness domain (subconscious subdomain). The stem is the Silver Bridge subdomain (Matrix domain). The stem is the Silver Bridge as the Matrix-side principle of mediation, and its correspondence reaches Consciousness through the crossings of the serpents.
+- Recall depends on techniques, such as hypnosis, and the technique-assisted route depends on the memory model.
+- Dreaming can be entirely subconscious, partly conscious, or lucid.
+
+        CONSCIOUSNESS domain: subconscious subdomain (serpent 2)
+               \     |     /
+                \    |    /
+                 \   |   /
+                  \  |  /
+                   \ | /
+                    \|/
+                     X        crossings = the limbo
+                    /|\
+                   / | \
+                  /  |  \
+                 /   |   \
+        NEUROPSYCHE domain: quantum patterns subdomain (serpent 1)
+
+        stem | = Silver Bridge subdomain of the Matrix domain
+
+Proposed, awaiting acceptance:
+
+- Memory model: memory has two aspects. The neuropsychic trace (serpent 1) is what the neuropsychic state keeps as a quantum pattern. The conscious retention (serpent 2) is the content retained by Consciousness as subconscious content. Recall is their re-articulation through the limbo, at the crossings.
+- Recall techniques act on attention and return retained content to the limbo. Unretained content cannot be recalled by any technique. A technique can also set off subconscious construction, whose result is not retrieval of retained content. Which serpent a technique reaches depends on the memory model: a technique acting through attention reaches the subconscious serpent, and a cue arriving through sensory reception reaches the neuropsychic serpent.
+- In a partly conscious dream, Consciousness takes part in some of the content and the rest remains subconscious. No separate term such as semiconscious is needed.
+- An entirely subconscious dream is not experienced while it occurs, because Actual Qualia are consciously experienced contents (Glossary). A partly conscious dream is experienced in part, and a lucid dream is experienced.
+- A dream is constructed from retained content and not from new signals, so the test of a candidate sign against the actual world construct is relaxed; a lucid dream restores part of it. This is an inference.
+- Lucid dreaming involves reflexive awareness of one's own state, which is the case for a defined term for apperception.
+
+## 6. Open points
+
+- Subconscious construction: the relation of subconscious construction and dreaming to the Experienced Reality constituted by Consciousness.
 - Re-acquisition: whether unretained content leaves a trace in the neuropsychic state, given that the neuropsychic succession is Markovian.
 - Unresolved contents: what completes the annihilation of a rejected content, how unresolved contents are resolved, and their relation to the subconscious. Freud's distinction between the preconscious and the unconscious proper, and his notion of repression, are contrasts only.
 - Psychological and psychiatric problems: this is the author's hypothesis about unresolved contents; it is not a clinical claim of the canonical architecture.
 - Retention: Consciousness retains content that it does not comprehend; the nature of this retention is not yet defined.
 - The two Consciousness tetrahedra: the Architectural Axioms list Aesthesis, Perception, Volition, Act (center Intentionality); Tetrahedral Architecture section 15 lists Perception, Appetite, Volition, Rationality (center G-Responsibility).
 - Apperception, in the sense of reflexive awareness of one's own perceiving, as a possible later term, defined in TACE terms.
+- Partly conscious dreaming: how the conscious and the subconscious parts of a dream are related, and what determines the degree of participation of Consciousness.
+- Memory model: how the neuropsychic trace and the conscious retention are related, and what each keeps.
+- Caduceus: which structure the crossings of the serpents correspond to, and how the stem, the Silver Bridge as the Matrix-side principle of mediation, is reconciled with the canonical definition, which makes it the principle interlocking the Matrix's objective order with the semantic order of Consciousness.
