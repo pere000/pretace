@@ -1,0 +1,43 @@
+# Proposed working notes: modes of realization, casual accidents, and the Silver Bridge
+
+Status: proposed working notes, not canonical. Where this document differs from the canonical files (the Philosophical Constitution, the Semantic Constitution, the Tetrahedral Architecture and the Architectural Axioms, all UPDATED_1788571938433), the canonical files govern (Canonical Governance, section 32). A statement here becomes canonical only through explicit acceptance by the author and maintainer. Sections 1 to 4 record statements formulated by the author. Section 5 lists points that are open and not accepted.
+
+## 1. One structure, two modes of realization
+
+The same mathematically identical structure is realized in two modes by the Q-Form: as Pure Geometry in the Realm of Forms (transparent mode), and as an N-dimensional topological organization in the Physical Realm (constraining mode). Its mathematical identity is preserved in both. The Physical Realm mode can be called a temporal mode of realization of the one ontological reality; "mode of realization" is preferred to "version", which suggests a copy.
+
+Aesthesis preserves the continuity of identity across both modes (Architectural Axioms, section 8).
+
+## 2. Structural core and casual accidents
+
+In the Physical Realm the structural form is its structural core together with casual accidents (Tetrahedral Architecture, section 20).
+
+The first casual accident of a structural form at a node is its spatio-temporal relation: its initial position and its initial time (t0), the "here and now" of section 20. Other casual relations, such as colour, are of the same kind: contingent, peripheral and mutable, while the structural core remains. Casual content can be added to the core in the Physical Realm; a change of colour is an example.
+
+## 3. Existence, the Matrix, the Q-Form and the G-center
+
+- The Matrix actualizes.
+- The Q-Form determines the mode of realization.
+- Space-time-gravity is a condition of the physical mode (the topological necessity of Pure Geometry realized physically). Gravity may be minimal but is never zero.
+- The G-center gives each core its identity in the Realm of Forms: every content there has a G-center, the constitutional unity that makes the core of the entity be what it is.
+
+A structural form exists by the lawful actualization of the Matrix, not by being grasped. There is no physical space-time in the Realm of Forms; space-time there is a content of Consciousness, which exists as a structural form while it is grasped.
+
+The Matrix is not identified with space-time or with space-time-gravity. It remains the constitutional rule set for the lawful actualization of admissible structures in both realms.
+
+## 4. The Silver Bridge across modes of realization
+
+The Silver Bridge is the universal onto-epistemological isomorphic principle of Creation. It preserves one lawful correspondence across the whole span from the determinate form of a physical entity, as instantiated by the Q-Form at actualization, to the content grasped in Consciousness. The span is a continuity of mediation, not degrees of reality or stages in a sequence, and the correspondence holds simultaneously, as the canonical definition states.
+
+The Silver Bridge does not actualize and does not generate Meaning. In its intentional modes (SB-IDO and SB-IEO) it makes the lawful significance of entities available to Consciousness through Intelligence. Its non-intentional mode (SB-NAO) is the physical end of the same continuity. The perceptual interfaces of conscious beings, which may differ by species, belong to the conscious end of this continuity. They do not replace it, and no species' perception is the universal measure of reality.
+
+## 5. Open points, not accepted
+
+- Perception: a possible distinction between perception stricto sensu (the vertex of the Consciousness tetrahedron, section 15) and perception lato sensu (signal sensitivity that makes signals available for processing and does not establish consciousness).
+- Three levels: perception, non-intentional cognition (the Santiago Theory), and intentional cognition, which entails consciousness and the apprehension of significance.
+- Signal and Sign: the wording "transduction of Signal into Sign" conflicts with the canonical statement that the Silver Bridge neither translates nor reduces one order to the other. "Sign" is not defined in the canonical files. The Glossary defines Signal.
+- Conscious non-human physical entities: whether and how Consciousness, constituted through Intentional Patterning, can belong to such entities is not stated in the canonical files.
+- Accidents in the Realm of Forms: beyond space-time as a content of Consciousness, whether the Realm of Forms mode has accidents is not stated.
+- "Deterministic": the claim that Matrix-governed transitions are deterministic needs a definition before it is accepted.
+- Gravity: whether the physical center of gravity (G-Mass, Tetrahedral Architecture section 29) is the physical counterpart of the G-center in the Realm of Forms.
+- Truth and the Interface Theory of Perception: how the classical definition of truth relates to Hoffman's interface, given that the Silver Bridge preserves isomorphic correspondence.
