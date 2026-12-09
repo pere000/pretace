@@ -1,6 +1,6 @@
 # Proposed working notes: perception, attention and the limbo between neuropsyche and consciousness
 
-Status: proposed working notes, not canonical. Where this document differs from the canonical files (the Philosophical Constitution, the Semantic Constitution, the Tetrahedral Architecture and the Architectural Axioms, all UPDATED_1788571938433), the canonical files govern (Canonical Governance, section 32). A statement here becomes canonical only through explicit acceptance by the author and maintainer. Sections 1, 2 and 5 record the picture formulated by the author, and section 5 separates its proposals awaiting acceptance. Section 3 and section 4 are proposals awaiting acceptance. Section 6 lists open points. Other open points remain in proposedModesOfRealization.md, section 5.
+Status: proposed working notes, not canonical. Where this document differs from the canonical files (the Philosophical Constitution, the Semantic Constitution, the Tetrahedral Architecture and the Architectural Axioms, all UPDATED_1788571938433), the canonical files govern (Canonical Governance, section 32). A statement here becomes canonical only through explicit acceptance by the author and maintainer. Sections 1, 2, 3 and 5 record statements formulated by the author, or proposed and accepted by the author as working statements. Section 4 records a proposal that is not yet formulated. Section 6 lists open points. Acceptance in these notes makes a statement a working statement of these notes and does not make it canonical; promotion into the canonical files requires explicit acceptance under section 32 and a revision of the canonical file. Other open points remain in proposedModesOfRealization.md, section 5.
 
 ## 1. The flow from sensory reception to conscious knowledge
 
@@ -37,7 +37,7 @@ Status: proposed working notes, not canonical. Where this document differs from 
 - The preconscious and the subconscious belong to the unconscious.
 - Before appropriation, what Intelligence holds is a candidate sign and not yet Meaning, because Meaning arises within Consciousness (Tetrahedral Architecture, section 27). The three verbs appropriate, modify and reject are those of Architectural Axioms, section 18.
 
-## 3. Proposed wording, awaiting acceptance
+## 3. Wording accepted as working statements
 
 - Apprehension of significance requires an Act of Consciousness (the Silver Bridge mode SB-IDO). Content held by Intelligence at the limit of consciousness is not apprehended, is not comprehended, and does not constitute knowledge.
 - Perception lato sensu is the sensitivity of a system to signals arising from its organization and its relations, by which those signals become available for further processing. It does not establish consciousness or intentional knowledge, and it occurs in non-conscious systems and below the threshold of conscious beings. Perception stricto sensu is perception lato sensu apprehended by an Act of Consciousness; it is the vertex of the Consciousness tetrahedron. Unqualified "perception" in the canonical files means the strict sense. Perception lato sensu is not identified with Aesthesis or with Intellect.
@@ -57,8 +57,8 @@ The author's statements:
 - Recall depends on techniques, such as hypnosis, and the technique-assisted route depends on the memory model.
 - Dreaming can be entirely subconscious, partly conscious, or lucid.
 - Experience is a conscious phenomenon. An entirely subconscious dream is not experienced while it occurs; a partly conscious dream is experienced in part, and a lucid dream is experienced.
-- The memory quantum pattern belongs to the physical boundary of the subject or human person.
-- Whether anything of the conscious retention outlasts death belongs to theology, spirituality and mysticism, not to the metaphysical architecture (Architectural Axioms, section 28). The architecture limits itself to this: the memory quantum pattern belongs to the physical boundary of the person, and the conscious retention belongs to Consciousness. Across many cultures, a consensus is reported that something called sanctity and glory remains attached to souls and may take part in their reincarnation or resurrection. This is noted as a cultural and theological claim and is not a statement of the architecture.
+- The memory quantum patterns belong to the physical boundary of the subject or human person.
+- Whether anything of the conscious retention outlasts death belongs to theology, spirituality and mysticism, not to the metaphysical architecture (Architectural Axioms, section 28). The architecture limits itself to this: the memory quantum patterns belong to the physical boundary of the person, and the conscious retention belongs to Consciousness. Across many cultures, a consensus is reported that something called sanctity and glory remains attached to souls and may take part in their reincarnation or resurrection. This is noted as a cultural and theological claim and is not a statement of the architecture.
 
         CONSCIOUSNESS domain: subconscious subdomain (serpent 2)
                \     |     /
@@ -76,14 +76,14 @@ The author's statements:
 
         stem | = Silver Bridge subdomain of the Matrix domain
 
-Proposed, awaiting acceptance:
+Proposed by Claude and accepted by the author as working statements:
 
-- Memory model: memory has two aspects. The neuropsychic trace (serpent 1) is the memory quantum pattern, which belongs to the physical boundary of the subject or human person (the quantum-field organization). The conscious retention (serpent 2) is the content retained by Consciousness as subconscious content. Recall is their re-articulation through the limbo, at the crossings.
-- The two serpents correspond to the two co-principles of the human being: serpent 1 to the quantum-field organization (the body side) and serpent 2 to the soul side (Consciousness), with the Silver Bridge as the stem between them. This is an inference.
+- Memory model: memory has two aspects. The neuropsychic trace (serpent 1) consists of the memory quantum patterns, which belong to the physical boundary of the subject or human person (the quantum-field organization). The conscious retention (serpent 2) is the content retained by Consciousness as subconscious content. Recall is their re-articulation through the limbo, at the crossings.
+- The two serpents correspond to the two co-principles of the human being: serpent 1 to the quantum-field organization (the body side) and serpent 2 to the soul side (Consciousness), with the Silver Bridge as the stem between them.
 - Recall techniques act on attention and return retained content to the limbo. Unretained content cannot be recalled by any technique. A technique can also set off subconscious construction, whose result is not retrieval of retained content. Which serpent a technique reaches depends on the memory model: a technique acting through attention reaches the subconscious serpent, and a cue arriving through sensory reception reaches the neuropsychic serpent.
 - In a partly conscious dream, Consciousness takes part in some of the content and the rest remains subconscious. No separate term such as semiconscious is needed.
-- A dream is constructed from retained content and not from new signals, so the test of a candidate sign against the actual world construct is relaxed; a lucid dream restores part of it. This is an inference.
-- Lucid dreaming involves reflexive awareness of one's own state, which is the case for a defined term for apperception.
+- A dream is constructed from retained content and not from new signals, so the test of a candidate sign against the actual world construct is relaxed; a lucid dream restores part of it.
+- Lucid dreaming involves reflexive awareness of one's own state, which makes the case for a defined term for apperception; the term itself is still to be defined.
 
 ## 6. Open points
 
