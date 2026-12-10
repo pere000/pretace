@@ -17,6 +17,10 @@ before lawful actualization/substantiation.
 The Realm of Forms is not a Platonic repository of eternally existing Forms.
 It contains actualized/substantiated formal reality according to its proper
 mode of participation.
+It has an actual dimension, the actualized formal reality, and a potential
+dimension, Prime Potency, which is actualized in the Metaphysical Singularity
+as one of its constitutive principles. The potential dimension holds
+possibilities, not actual formal substances.
 
 ## 3. Formal Substantiation
 
@@ -142,17 +146,22 @@ Modes of Being presently distinguished:
 ## 11. Realm of Forms Tetrahedron
 
 Vertices:
+- Prime Potency
 - Intelligence
 - Consciousness
 - Matrix
-- Beings
 
 Center:
-- G-Constructivity
+- G-Being
 
-This tetrahedron expresses the constructive organization of the Realm of Forms:
-Intelligence, Consciousness, Matrix, and actualized Beings participate in one
-constitutional complex.
+This tetrahedron expresses the constitutive organization of the Realm of Forms,
+created and actualized in the Metaphysical Singularity as one complete
+structural unit not divisible into separate parts. Prime Potency is its
+potential dimension, the possibility of actualization. Intelligence,
+Consciousness and Matrix are the principles by which possibility is lawfully
+actualized. Its center of gravity G-Being is esse, the being whose possibility
+arises from Prime Potency. As the constitutional unity of the complete
+tetrahedron, it is the Realm of Forms itself.
 
 ## 12. G-Intelligence Tetrahedron
 

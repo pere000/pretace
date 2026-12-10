@@ -184,9 +184,9 @@ The Being Tetrahedron expresses how possible beings become determinate beings an
 
 ### 5.2 Realm of Forms Tetrahedron
 
-- Vertices: Intelligence, Consciousness, Matrix, Beings.
-- Center: G-Constructivity.
-- Meaning: constructive organization of the Realm of Forms, in which Intelligence, Consciousness, Matrix, and actualized Beings participate in one constitutional complex.
+- Vertices: Prime Potency, Intelligence, Consciousness, Matrix.
+- Center: G-Being.
+- Meaning: constitutive organization of the Realm of Forms, created and actualized in the Metaphysical Singularity as one complete structural unit. Prime Potency is its potential dimension; Intelligence, Consciousness and Matrix are the principles by which possibility is lawfully actualized; G-Being is esse, the being whose possibility arises from Prime Potency, and as the unity of the tetrahedron it is the Realm of Forms itself.
 
 ### 5.3 G-Intelligence Tetrahedron
 
