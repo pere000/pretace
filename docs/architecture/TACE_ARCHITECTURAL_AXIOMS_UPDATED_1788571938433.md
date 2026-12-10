@@ -132,18 +132,20 @@ The previous notion of "cycle" is abandoned.
 
 # 10. Consciousness
 
-The Tetrahedron of Consciousness constitutes the minimal constitutional geometry necessary for the existence of an individual conscious formal substance.
-
 Vertices:
 
-- Aesthesis
 - Perception
+- Appetite
 - Volition
-- Act
+- Rationality
 
 Center:
 
-- Intentionality
+- G-Responsibility
+
+The tetrahedron expresses the constitutional organization of individual conscious participation.
+
+**G-Responsibility** is not identical to Freedom. Responsibility concerns the answerability of an individual conscious being for its intentional participation.
 
 ---
 

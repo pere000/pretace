@@ -214,14 +214,14 @@ The Being Tetrahedron expresses how possible beings become determinate beings an
 
 ### 5.6 Consciousness Tetrahedron
 
-The current canonical specification differs from the older axioms here.
+The Architectural Axioms, section 10, carry the same specification.
 
 - Current vertices: Perception, Appetite, Volition, Rationality.
 - Current center: G-Responsibility.
 - Meaning: constitutional organization of individual conscious participation.
 - G-Responsibility is not Freedom; it is answerability of an individual conscious being for intentional participation.
 
-The older axioms use vertices Aesthesis, Perception, Volition, Act and center Intentionality, describing this as the minimal geometry of an individual conscious formal substance. This is historical or superseded where it conflicts with the current canonical specification.
+An earlier version of the axioms used vertices Aesthesis, Perception, Volition, Act and center Intentionality, describing this as the minimal geometry of an individual conscious formal substance. That version is superseded by the current specification.
 
 ### 5.7 Operativity Tetrahedron
 
@@ -526,7 +526,7 @@ The current axioms and current tetrahedral specification jointly establish these
 - Materiality is a mode of physical participation and is not Matter.
 - Completeness depends on Mode of Being; disembodied human soul is incomplete in the human mode.
 - The current canonical specification added Being, Realm of Forms, Matrix, Angelic Being, and Human Being/Human Soul tetrahedra and current centers/vertices.
-- The older axioms' Consciousness tetrahedron (Aesthesis, Perception, Volition, Act; Intentionality) conflicts with the current one (Perception, Appetite, Volition, Rationality; G-Responsibility). Use the current specification when its canonical status is applicable.
+- An earlier version of the axioms had a different Consciousness tetrahedron (Aesthesis, Perception, Volition, Act; Intentionality). It was replaced by the current one (Perception, Appetite, Volition, Rationality; G-Responsibility), which the Architectural Axioms and the Tetrahedral Architecture now share.
 - The former July 16 Ontological Tetrahedron of Being, Intelligence, Selectivity, and Operativity is explicitly historical where it conflicts with the current specification.
 
 ## 12. Roadmap and planning
