@@ -98,11 +98,11 @@ The Silver Bridge is defined as the Universal Onto-Epistemological Isomorphic Pr
 
 ### 4.2 Creator, creation, potency, and form
 
-The Logos is the unique uncreated Creator and the source of all created being. Prime Potency is the first created possibility; it arises within creation and is not uncreated. Every created possibility depends upon the Logos. Creation precedes every created possibility.
+The Logos is the unique uncreated Creator and the source of all created being. Prime Potency is the first created possibility; it arises within creation and is not uncreated. In the Metaphysical Singularity it coincides with Intelligence, Consciousness and Matrix as the constitutive principles of the Realm of Forms. Every created possibility depends upon the Logos. Creation precedes every created possibility.
 
 The Matrix is created and is a created ontological order. Q-Form is created and is a created formal order within TACE ontology. Q-Form is the universal principle of instantiation and must not be identified with Creation. Forms are intelligible principles of determination. Being is understood through the ordered relation of Creator, creation, potency, form, and actualization.
 
-Creation and Actualization are ontologically distinct operations. Actualization is the passage from potency to determinate being and realizes what is possible in creation. Reality unfolds through historical actualization. Actualization is universal and is not restricted to the Physical Realm.
+Creation and Actualization are ontologically distinct operations, and may coincide in a Singularity. Actualization is the passage from potency to determinate being and realizes what is possible in creation. Reality unfolds through historical actualization. Actualization is universal and is not restricted to the Physical Realm.
 
 ### 4.3 Participation and domains
 
