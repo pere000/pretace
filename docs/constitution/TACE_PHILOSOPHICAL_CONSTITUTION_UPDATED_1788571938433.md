@@ -80,7 +80,7 @@ This constitution is subordinate to accepted ontology and accepted ADRs.
 
 4.1. The Logos SHALL be the unique uncreated Creator.
 
-4.2. Prime Potency SHALL be the first created possibility.
+4.2. Prime Potency SHALL be the first created possibility, and in the Metaphysical Singularity it SHALL coincide with Intelligence, Consciousness and Matrix as the constitutive principles of the Realm of Forms.
 
 4.3. Every created possibility SHALL depend upon the Logos.
 
@@ -102,7 +102,7 @@ This constitution is subordinate to accepted ontology and accepted ADRs.
 
 4.12. Created reality SHALL comprise two complementary and inextricably interlocked domains: the Realm of Forms and the Physical Realm.
 
-4.13. Creation and Actualization SHALL be ontologically distinct operations.
+4.13. Creation and Actualization SHALL be ontologically distinct operations, and MAY coincide in a Singularity.
 
 4.14. TACE SHALL distinguish an accepted ontological framework of Primordial Creation, Historical Creation, and Continuous Actualization.
 
