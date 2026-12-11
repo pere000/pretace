@@ -41,7 +41,7 @@ TACE progressively replaces substance-centered description with **constitutional
 
 A mature TACE tetrahedron is not merely a visualization. It is a minimal constitutional geometry containing:
 
-- Four primitive constitutional principles, represented by vertices.
+- Four primitive constitutional principles, each primitive at the level of its tetrahedron, represented by vertices.
 - Six primitive reciprocal ontological relations, represented by edges.
 - Four emergent constitutional properties, represented by faces.
 - One constitutional unity, represented by the center of gravity.
