@@ -238,11 +238,11 @@ answerability of an individual conscious being for its intentional participation
 Vertices:
 - Aesthesis
 - Matrix
-- Silver Bridge
+- Tendency
 - Q-Form
 
 Center:
-- Operativity
+- G-Operativity
 
 It constitutes the constitutional geometry governing lawful realization.
 

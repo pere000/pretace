@@ -157,12 +157,12 @@ Vertices:
 
 - Aesthesis
 - Matrix
-- Silver Bridge
+- Tendency
 - Q-Form
 
 Center:
 
-- Operativity
+- G-Operativity
 
 ---
 
@@ -248,10 +248,10 @@ Shared constitutional primitives connect neighboring tetrahedra.
 
 Aesthesis
 
-Shared between:
+Constitutionally connects:
 
 - Operativity
-- Intentionality
+- G-Aesthesis
 
 Q-Form
 

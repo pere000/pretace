@@ -225,8 +225,8 @@ An earlier version of the axioms used vertices Aesthesis, Perception, Volition, 
 
 ### 5.7 Operativity Tetrahedron
 
-- Vertices: Aesthesis, Matrix, Silver Bridge, Q-Form.
-- Center: Operativity.
+- Vertices: Aesthesis, Matrix, Tendency, Q-Form.
+- Center: G-Operativity.
 - Meaning: constitutional geometry governing lawful realization.
 
 ### 5.8 Physics Tetrahedron
