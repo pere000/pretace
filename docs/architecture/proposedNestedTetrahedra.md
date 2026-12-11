@@ -43,11 +43,10 @@ Where this stands in the canon:
 - Wording (accepted): the author's phrase "meaning given by the Silver Bridge" is recorded as "the significance made available through the Silver Bridge", because [Architecture §26, lines 381-390](https://github.com/pere000/pretace/blob/924f2ec/docs/architecture/TACE_TETRAHEDRAL_ARCHITECTURE_UPDATED_1788571938433.md#L381-L390) says the Silver Bridge does not generate Meaning, which arises in Consciousness.
 - Tendency is defined in the Glossary; Wish is not yet defined and is no longer a vertex of the candidate. Wish is to be treated with the Subject tetrahedron.
 - Perception, Volition and Rationality as tetrahedra are not yet formulated. Attention now has a candidate tetrahedron attached to Appetite through Selection; where Attention itself stands in Consciousness is open.
-- [Architecture §24, lines 351-363](https://github.com/pere000/pretace/blob/924f2ec/docs/architecture/TACE_TETRAHEDRAL_ARCHITECTURE_UPDATED_1788571938433.md#L351-L363): a revision would qualify the word "primitive" as "primitive at its level".
 - [Architecture §1, lines 8-13](https://github.com/pere000/pretace/blob/924f2ec/docs/architecture/TACE_TETRAHEDRAL_ARCHITECTURE_UPDATED_1788571938433.md#L8-L13) calls Prime Potency the unique ontological repository of admissible possibilities. It is read here as the potential dimension of the Realm of Forms, and §1 is unchanged.
 - Selection in the Appetite candidate: its link is open. If it is the same vertex as Selection in the Attention candidate, its link is Attention.
 - Focusing in the Attention candidate: its link is open.
 - Silver Bridge: no longer a vertex of any tetrahedron; its placement is open.
 - Matrix and Operativity: the Matrix tetrahedron has the vertex Operativity, and the Operativity tetrahedron has the vertex Matrix. This is a cycle, and it already existed.
 - Whether the canon should state that the Operativity tetrahedron is the Matrix vertex developed in detail.
-- The meaning of "link" in the candidates (shared vertex or development of a vertex) is to be fixed.
+- Wording (accepted): in the candidates, a link is a relation or bridge to another tetrahedron or tetrahedra.

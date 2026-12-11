@@ -352,7 +352,7 @@ They SHALL NOT be conflated with Structural Forms.
 
 Every mature TACE tetrahedron has architectural meaning at every geometric level.
 
-**Vertices** — primitive constitutional principles.
+**Vertices** — primitive constitutional principles, each primitive at the level of its tetrahedron.
 
 **Edges** — primitive reciprocal ontological relations.
 

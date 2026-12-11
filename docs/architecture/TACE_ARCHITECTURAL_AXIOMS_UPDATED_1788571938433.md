@@ -268,7 +268,7 @@ Every tetrahedron possesses ontological meaning at every geometric level.
 
 Vertices
 
-Primitive constitutional principles.
+Primitive constitutional principles, each primitive at the level of its tetrahedron.
 
 Edges
 
