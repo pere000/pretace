@@ -41,10 +41,9 @@ Where this stands in the canon:
 
 - Appetite tetrahedron: the relation of G-Assimilation, which is followed by modification with a constructive purpose, to the three verbs appropriate, modify and reject of [Axioms §18, lines 295-301](https://github.com/pere000/pretace/blob/924f2ec/docs/architecture/TACE_ARCHITECTURAL_AXIOMS_UPDATED_1788571938433.md#L295-L301).
 - Wording (accepted): the author's phrase "meaning given by the Silver Bridge" is recorded as "the significance made available through the Silver Bridge", because [Architecture §26, lines 381-390](https://github.com/pere000/pretace/blob/924f2ec/docs/architecture/TACE_TETRAHEDRAL_ARCHITECTURE_UPDATED_1788571938433.md#L381-L390) says the Silver Bridge does not generate Meaning, which arises in Consciousness.
-- Tendency is defined in the Glossary; Wish is not yet defined and is no longer a vertex of the candidate.
+- Tendency is defined in the Glossary; Wish is not yet defined and is no longer a vertex of the candidate. Wish is to be treated with the Subject tetrahedron.
 - Perception, Volition and Rationality as tetrahedra are not yet formulated. Attention now has a candidate tetrahedron attached to Appetite through Selection; where Attention itself stands in Consciousness is open.
 - [Architecture §24, lines 351-363](https://github.com/pere000/pretace/blob/924f2ec/docs/architecture/TACE_TETRAHEDRAL_ARCHITECTURE_UPDATED_1788571938433.md#L351-L363): a revision would qualify the word "primitive" as "primitive at its level".
-- Time and space as possibilities contained in Prime Potency: the Philosophical Constitution has no clause on them, and only the Glossary entry for the Metaphysical Singularity states it.
 - [Architecture §1, lines 8-13](https://github.com/pere000/pretace/blob/924f2ec/docs/architecture/TACE_TETRAHEDRAL_ARCHITECTURE_UPDATED_1788571938433.md#L8-L13) calls Prime Potency the unique ontological repository of admissible possibilities. It is read here as the potential dimension of the Realm of Forms, and §1 is unchanged.
 - Selection in the Appetite candidate: its link is open. If it is the same vertex as Selection in the Attention candidate, its link is Attention.
 - Focusing in the Attention candidate: its link is open.
