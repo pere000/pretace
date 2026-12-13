@@ -125,7 +125,7 @@ The Matrix determines mathematical organization; Q-Form instantiates it as quant
 
 **Consciousness** is the primordial ontological individuality constituted through Intentional Informing or Intentional Patterning. It is the principle through which created beings intentionally participate in Intelligence. It does not create intelligibility or determine objective reality; it participates in intelligibility through semantic organization.
 
-Consciousness is the ontological ground of perception, understanding, thought, judgment, meaning, communication, and freedom. Perception is intentional participation through which Consciousness apprehends semantic structures corresponding to objective mathematical structures. A conceptual sequence is:
+Consciousness is the ontological ground of intentional cognition: perception, understanding, thought, judgment, meaning, communication, and freedom. Perception is intentional participation through which Consciousness apprehends semantic structures corresponding to objective mathematical structures. A conceptual sequence is:
 
 `Q-material substance -> quantum pattern -> mathematical structure -> Silver Bridge -> semantic structure -> Consciousness -> intentional participation -> abstraction -> concept -> thought -> meaning`
 

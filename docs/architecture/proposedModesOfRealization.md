@@ -1,6 +1,6 @@
 # Proposed working notes: modes of realization, casual accidents, and the Silver Bridge
 
-Status: proposed working notes, not canonical. Where this document differs from the canonical files (the Philosophical Constitution, the Semantic Constitution, the Tetrahedral Architecture and the Architectural Axioms, all UPDATED_1788571938433), the canonical files govern (Canonical Governance, section 32). A statement here becomes canonical only through explicit acceptance by the author and maintainer. Sections 1 to 4 record statements formulated by the author. Section 5 lists points that are open and not accepted.
+Status: proposed working notes, not canonical. Where this document differs from the canonical files (the Philosophical Constitution, the Semantic Constitution, the Tetrahedral Architecture and the Architectural Axioms, all UPDATED_1788571938433), the canonical files govern (Canonical Governance, section 32). A statement here becomes canonical only through explicit acceptance by the author and maintainer. Sections 1 to 5 record statements formulated by the author. Section 6 lists points that are open and not accepted.
 
 ## 1. One structure, two modes of realization
 
@@ -33,10 +33,13 @@ The Silver Bridge is the universal onto-epistemological isomorphic principle of 
 
 The Silver Bridge does not actualize and does not generate Meaning. In its intentional modes (SB-IDO and SB-IEO) it makes the lawful significance of entities available to Consciousness through Intelligence. Its non-intentional mode (SB-NAO) is the physical end of the same continuity. The perceptual interfaces of conscious beings, which may differ by species, belong to the conscious end of this continuity. They do not replace it, and no species' perception is the universal measure of reality.
 
-## 5. Open points, not accepted
+## 5. Two levels of cognition
 
-- Perception: a possible distinction between perception stricto sensu (the vertex of the Consciousness tetrahedron, section 15) and perception lato sensu (signal sensitivity that makes signals available for processing and does not establish consciousness).
-- Three levels: perception, non-intentional cognition (the Santiago Theory), and intentional cognition, which entails consciousness and the apprehension of significance.
+Non-intentional cognition (the Santiago Theory) is the effective action of a living organization in its domain through its structural coupling; it does not require Consciousness, and it generates conditions for Consciousness without generating it. Intentional cognition entails Consciousness and the apprehension of significance. Perception lato sensu (signal sensitivity that makes signals available for processing) is used only as an illustration and has no constitutional status.
+
+## 6. Open points, not accepted
+
+- Which Modes of Being carry non-intentional cognition: only Cognitive, or also Vegetative.
 - Signal and Sign: the wording "transduction of Signal into Sign" conflicts with the canonical statement that the Silver Bridge neither translates nor reduces one order to the other. "Sign" is not defined in the canonical files. The Glossary defines Signal.
 - Conscious non-human physical entities: whether and how Consciousness, constituted through Intentional Patterning, can belong to such entities is not stated in the canonical files.
 - Accidents in the Realm of Forms: beyond space-time as a content of Consciousness, whether the Realm of Forms mode has accidents is not stated.
