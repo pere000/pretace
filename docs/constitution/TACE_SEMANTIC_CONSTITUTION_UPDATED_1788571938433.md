@@ -52,7 +52,9 @@ operations, representations, and generated outputs.
 similar expressions, synonyms, or colloquial approximations (e.g., the term
 "Logos" SHALL NOT be substituted with "Word" or "Reason", and the term "Matrix"
 SHALL NOT be substituted with "Grid" or "Environment" unless explicitly
-authorized by canonical ontology).
+authorized by canonical ontology). Canonical statements SHALL be reproduced
+with their wording unaltered, and a TACE term SHALL NOT be used in a sense other
+than the one the Glossary fixes.
 
 3.5. Reasoning engines SHALL preserve and expose the provenance of any
 retrieved, inferred, or referenced semantic statement whenever provenance data
@@ -92,6 +94,14 @@ parent-child class assignments.
 4.5. Every semantic resolution, inference, or output produced by a reasoning
 engine SHALL preserve its underlying semantic justification (the logical steps,
 rules, and canonical sources applied) to ensure transparency and auditability.
+
+4.6. Reasoning engines SHALL apply the following hierarchy of sources: (1) the
+meanings fixed by the TACE Glossary; (2) canonical definitions; (3) all other
+material. All canonical documents are written in the vocabulary of the TACE
+Glossary, and every term in every source SHALL be read as the Glossary defines
+it, never with a dictionary, encyclopedic, or everyday meaning. A lower level
+SHALL NOT override a higher level. When sources of different levels conflict,
+the higher level SHALL govern and the conflict SHALL be reported.
 
 5. Interaction with External Knowledge
 
@@ -157,6 +167,10 @@ noumenal constitution, preserving it as undetermined.
     (3.8), and canonized Section 4 title.
   - 2026-07-03: Canonical acceptance approved. Promoted to
     TACE_SEMANTIC_CONSTITUTION.md and status set to Canonical.
+  - 2026-12-14: Added rule 4.6 (hierarchy of sources: Glossary meanings,
+    canonical definitions, all other material) and extended rule 3.4 (wording
+    of canonical statements unaltered; Glossary senses fixed). Accepted by the
+    TACE author/maintainer.
 
 SEMANTIC CONSTITUTION VERIFIED
 Canonical.

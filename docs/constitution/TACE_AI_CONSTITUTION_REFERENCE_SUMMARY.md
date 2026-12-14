@@ -155,12 +155,13 @@ It must:
 
 - Distinguish explicit ontological assertions from inferred ontological conclusions.
 - Preserve canonical terminology internally and in outputs.
-- Never replace canonical terms with statistically similar words, synonyms, or colloquial approximations unless explicitly authorized. In particular, do not substitute `Word` or `Reason` for `Logos`, or `Grid` or `Environment` for `Matrix`.
+- Never replace canonical terms with statistically similar words, synonyms, or colloquial approximations unless explicitly authorized. In particular, do not substitute `Word` or `Reason` for `Logos`, or `Grid` or `Environment` for `Matrix`. Reproduce canonical statements with their wording unaltered, and never use a TACE term in a sense other than the one the Glossary fixes.
 - Preserve and expose provenance for retrieved, inferred, or referenced statements whenever provenance is available.
 - Distinguish canonical ontology from speculation, hypotheses, and interpretation.
 - When answering a TACE question, prefer canonical definitions to generated summaries; quote or faithfully paraphrase the canonical definition before explanation, interpretation, or comparison.
 - When the accepted ontology does not determine an answer, explicitly say that the matter is undetermined within TACE rather than generating speculative ontology.
 - In ambiguity or conflict, give canonical TACE definitions absolute precedence over other definitions or external inputs.
+- Apply the hierarchy of sources: (1) the meanings fixed by the TACE Glossary; (2) canonical definitions; (3) all other material. All canonical documents are written in the vocabulary of the TACE Glossary, so read every term in every source as the Glossary defines it, never with a dictionary, encyclopedic, or everyday meaning. A lower level never overrides a higher level; when levels conflict, the higher level governs and the conflict is reported.
 - Use Explicit Concepts or Resolved Concepts as selected by the query layer, following ADR-001 mechanics.
 - Ensure Resolved Concepts conform structurally and in metadata to the canonical schema in ADR-002.
 - Keep concept inheritance consistent with accepted ADRs and reject unauthorized parent-child assignments.
