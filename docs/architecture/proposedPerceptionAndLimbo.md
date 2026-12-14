@@ -84,6 +84,7 @@ Proposed by Claude and accepted by the author as working statements:
 - In a partly conscious dream, Consciousness takes part in some of the content and the rest remains subconscious. No separate term such as semiconscious is needed.
 - A dream is constructed from retained content and not from new signals, so the test of a candidate sign against the actual world construct is relaxed; a lucid dream restores part of it.
 - Lucid dreaming involves reflexive awareness of one's own state, which makes the case for a defined term for apperception; the term itself is still to be defined.
+- Contrast: Gallimore posits that the brain builds the experiential world model from patterns of neural information, and that all experience is of models made by the brain. In TACE the neuropsyche builds the World Construct, but the World Construct is not the Experienced Reality, which Consciousness constitutes through intentional participation. The two accounts agree that the building takes place in the brain or neuropsyche, and differ on the role of Consciousness.
 
 ## 6. Open points
 
