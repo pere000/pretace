@@ -43,7 +43,9 @@ Candidate: a relation in the inert domain is a lawful relation admitted by the M
 
 Candidate: the Logos, as Creator and Unmoved Mover, is the primordial source of Sense and of flow. Sense is the source of Sensibility, and Sensibility is the source of Sensation.
 
-Contrast: Luhmann extends autopoiesis to social systems, whose constituents are communications and whose environment contains the living and psychic systems; his communication is meaning-based, and Maturana rejected the extension. Relational quantum mechanics (Rovelli) treats the state of a system as relative to any other physical system, with no need of consciousness; the identity of a system is then only structural, whereas Autopoiesis requires a system that preserves its identity.
+Candidate: a social system includes conscious formal substances as participants. Its communications are sign-based sensu lato (Signals, a kind of Sense) and meaning-based sensu stricto, because Consciousness takes part directly, as intentional relations. Communication in a system without conscious participants is not called social. A social system would have non-intentional cognition if it satisfies Autopoiesis. Intentional cognition takes place in it through its conscious participants, but the system is not itself a conscious formal substance. Contrast: Luhmann excludes human beings from the social system so that its communications produce its own elements; the Glossary's Autopoiesis, which asks for closure and identity and not for self-production of components, is weaker than his.
+
+Contrast: Luhmann extends autopoiesis to social systems, whose constituents are communications and whose environment contains the living and psychic systems; his communication is meaning-based, whereas in TACE Meaning arises only with Consciousness, and Maturana rejected the extension. Relational quantum mechanics (Rovelli) treats the state of a system as relative to any other physical system, with no need of consciousness; the identity of a system is then only structural, whereas Autopoiesis requires a system that preserves its identity.
 
 ## 7. Open points, not accepted
 
