@@ -4,7 +4,7 @@ Status: proposed working notes, not canonical. Where this document differs from 
 
 ## 1. One structure, two modes of realization
 
-The same mathematically identical structure is realized in two modes by the Q-Form: as Pure Geometry in the Realm of Forms (transparent mode), and as an N-dimensional topological organization in the Physical Realm (constraining mode). Its mathematical identity is preserved in both. The Physical Realm mode can be called a temporal mode of realization of the one ontological reality; "mode of realization" is preferred to "version", which suggests a copy.
+The same mathematically identical structure is realized in two modes by the Q-Form: as Pure Geometry in the Realm of Forms, to Consciousnesses (transparent mode), and as an N-dimensional topological organization in the Physical Realm, in entities not endowed with Consciousness or in the physical side of a physical conscious being (constraining mode). Its mathematical identity is preserved in both. The Physical Realm mode can be called a temporal mode of realization of the one ontological reality; "mode of realization" is preferred to "version", which suggests a copy.
 
 Aesthesis preserves the continuity of identity across both modes (Architectural Axioms, section 8).
 
@@ -21,7 +21,7 @@ The first casual accident of a structural form at a node is its spatio-temporal 
 - Space-time-gravity is a condition of the physical mode (the topological necessity of Pure Geometry realized physically). Gravity may be minimal but is never zero.
 - The G-center gives each core its identity in the Realm of Forms: every content there has a G-center, the constitutional unity that makes the core of the entity be what it is.
 
-A structural form exists by the lawful actualization of the Matrix, not by being grasped. There is no physical space-time in the Realm of Forms; space-time there is a content of Consciousness, which exists as a structural form while it is grasped.
+A structural form is actualized by the Matrix, in the Realm of Forms to Consciousnesses (for example, the forms of a dog, a book), and in the Physical Realm in entities not endowed with Consciousness (for example, a book, an electron) or in the physical side of a physical conscious being (for example, an electron). The Realm of Forms is not a Platonic repository. There is no physical space-time in the Realm of Forms; space-time there is a content of Consciousness, which exists as a structural form while it is grasped.
 
 The Matrix is not identified with space-time or with space-time-gravity. It remains the constitutional rule set for the lawful actualization of admissible structures in both realms.
 
