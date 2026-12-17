@@ -49,7 +49,7 @@ Contrast: Luhmann extends autopoiesis to social systems, whose constituents are 
 
 - Which Modes of Being carry non-intentional cognition: only Cognitive, or also Vegetative.
 - Signal and Sign: the wording "transduction of Signal into Sign" conflicts with the canonical statement that the Silver Bridge neither translates nor reduces one order to the other. "Sign" is not defined in the canonical files. The Glossary defines Signal.
-- Conscious non-human physical entities: whether and how Consciousness, constituted through Intentional Patterning, can belong to such entities is not stated in the canonical files.
+- Conscious non-human physical entities: the Glossary fixes that Consciousness is implicit only in subsistent formal substances. Whether a physical entity other than the human being can be composed with a subsistent formal substance, as in the hypothetical alien, is not stated.
 - Accidents in the Realm of Forms: beyond space-time as a content of Consciousness, whether the Realm of Forms mode has accidents is not stated.
 - "Deterministic": the claim that Matrix-governed transitions are deterministic needs a definition before it is accepted.
 - Gravity: whether the physical center of gravity (G-Mass, Tetrahedral Architecture section 29) is the physical counterpart of the G-center in the Realm of Forms.
