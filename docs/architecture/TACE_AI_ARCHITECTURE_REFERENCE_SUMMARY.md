@@ -150,7 +150,7 @@ The current canonical tetrahedral specification states:
 - **Idiomorphic** means that the individual subsistent formal substance is not constituted through the hylomorphic Form/Q-Form unity characteristic of physical human embodiment.
 - Angelic freedom is real but differs in degree or mode from human freedom.
 - The human being is constitutionally hylomorphic: organic, formal, responsible, and hylomorphic, with center G-Mode of Person.
-- The human soul is the substantial form of the individual human being, historically created at conception, not a pre-existent angel-like subsistent conscious substance.
+- The human soul is the substantial form of the individual human being, historically created at conception, not a pre-existent angel-like substance.
 - Human freedom and responsibility are genuine but differ in degree or mode from angelic freedom.
 
 ### 4.11 Materiality, matter, and completeness
