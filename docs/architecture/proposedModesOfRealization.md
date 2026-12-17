@@ -35,7 +35,7 @@ The Silver Bridge does not actualize and does not generate Meaning. In its inten
 
 ## 5. Two levels of cognition
 
-Non-intentional cognition (the Santiago Theory) is the effective action of a living organization in its domain through its structural coupling; it does not require Consciousness, and it generates conditions for Consciousness without generating it. Intentional cognition entails Consciousness and the apprehension of significance. Perception lato sensu (signal sensitivity that makes signals available for processing) is used only as an illustration and has no constitutional status.
+Non-intentional cognition is a mode of organization, and therefore a mode of esse (existence), ontologically independent of Consciousness. The Santiago Theory (Maturana and Varela) describes it for living organization. It involves operations, such as the action by which the organization maintains itself in its domain through its structural coupling, but it is not itself an operation. It generates conditions for Consciousness without generating it. Intentional cognition is the reception of significance by a conscious formal substance, by apprehension in the human soul united to its body or by infusion in an angel or a human soul apart from its body, and it entails Consciousness. Perception lato sensu (signal sensitivity that makes signals available for processing) is used only as an illustration and has no constitutional status.
 
 ## 6. Relations in the inert domain, Sense and Sensibility
 
