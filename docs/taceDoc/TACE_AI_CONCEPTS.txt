@@ -30,7 +30,7 @@
  Thomism | Philosophical and theological school derived from Thomas Aquinas.
  Truth | The conformity of intellect with reality and a transcendental perfection convertible with being.
  Unmoved_Mover | Necessary first principle whose actuality is uncaused and from which all dependent realities ultimately derive.
- Will | The rational appetite by means of which a conscious formal substance chooses goods and ends.
+ Will | The determination of the rational appetite toward goods and ends, which a conscious formal substance chooses.
  Autopoiesis | Capacity of a system to preserve its organizational closure and identity.
  Neuropsyche | The neuropsychic organization of a physical organism: the domain constraining and stabilizing the experiential instantiation of conscious acts in the Physical Realm. Consciousness itself and conscious physical events are distinct. Consciousness is implicit only in the subsistent formal substance and does not depend on a physical organization; it is conditioned by one only in some physical conscious beings, such as the human being (an embodied soul). Conscious physical events occur in the Physical Realm; in the human being they require the recursive coupling of Consciousness with the neuropsychic organization.
  Signal | A kind of Sense: a structured cause of change informative relative to a decoding model.
@@ -75,5 +75,6 @@
  TACE | Tegmark-Aquinas Conceptual Ecosystem bridging mathematical determinacy and conscious phenomenology.
  Tendency | The inclination toward what is wished. It is contingent and can take the form of aversion against what is wished.
  Unicity | The quality of the Creator's nature by which the Creator is one and only one (Philosophical Constitution, 4.1). It is uncreated. It is not an act; it is implicit in the Pure Act that the Creator is. Creatures are one and only one by participation in Unicity, not by identity with it (Philosophical Constitution, 6.5).
+ Volition | The capacity of self-determination through which conscious participation becomes freely directed.
  World Construct | The event, built in response to the stimuli of the world, that belongs to non-intentional cognition. It is built by the neuropsyche, and Consciousness interprets it. In a being not endowed with Consciousness it is built by Autopoiesis, as a behaviour of preservation based on adaptive fitness, and the being reacts to stimuli through it. It is not the Experienced Reality, which Consciousness constitutes through intentional participation.
  World Model | Gallimore's term for the model of the world that the brain builds from patterns of neural information, in which all experience is of models made by the brain. It is not a TACE concept. TACE distinguishes the World Construct, which the neuropsyche builds, from the Experienced Reality, which Consciousness constitutes. It is distinct from the self and world models of the conscious Subject.
