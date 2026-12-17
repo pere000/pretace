@@ -298,7 +298,7 @@ in degree or mode to angelic freedom. Human responsibility remains genuine.
 
 The human soul is the substantial form of the individual human being and is
 historically created at conception; it is not a pre-existent angel-like
-subsistent conscious substance.
+substance.
 
 ## 20. Structural Formal Substances
 
