@@ -152,16 +152,17 @@ Vertices:
 - Matrix
 
 Center:
-- G-Being
+- G-Creation Design
 
 This tetrahedron expresses the constitutive organization of the Realm of Forms,
 created and actualized in the Metaphysical Singularity as one complete
-structural unit not divisible into separate parts. Prime Potency is its
+structural unit not divisible into separate parts. Prime Potency, Intelligence,
+Consciousness and Matrix are created simultaneously. Prime Potency is its
 potential dimension, the possibility of actualization. Intelligence,
 Consciousness and Matrix are the principles by which possibility is lawfully
-actualized. Its center of gravity G-Being is esse, the being whose possibility
-arises from Prime Potency. As the constitutional unity of the complete
-tetrahedron, it is the Realm of Forms itself.
+actualized. Its center of gravity G-Creation Design is the unique Design from
+the Pure Consciousness of the Creator, which is Creation as a singularity. The
+constitutional unity of the complete tetrahedron is the Realm of Forms.
 
 ## 12. G-Intelligence Tetrahedron
 
