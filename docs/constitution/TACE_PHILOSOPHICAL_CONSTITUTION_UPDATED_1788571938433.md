@@ -206,11 +206,23 @@ This constitution is subordinate to accepted ontology and accepted ADRs.
 
 9.8. TACE SHALL treat ultimate noumenal constitution as undetermined within this constitution.
 
-# 10. Revision History
+# 10. Canonical Acceptance of TACE Architectural Revisions
 
-10.1. This constitution SHALL record canonical revisions here.
+10.1. TACE canonical acceptance SHALL be explicit acceptance by the TACE author/maintainer.
 
-10.2. Revision History:
+10.2. A proposed TACE architectural change SHALL become canonical when explicitly accepted by the TACE author/maintainer.
+
+10.3. Once accepted, it SHALL be treated as superseding any previous formulation that it explicitly replaces.
+
+10.4. This rule concerns the internal canonical architecture and conceptual ontology of TACE. It SHALL NOT constitute ecclesial, magisterial, or external doctrinal authority.
+
+10.5. An explicitly accepted TACE architectural revision SHALL be treated as canonical for subsequent TACE reasoning even when older documents preserve the superseded formulation for historical or provenance purposes.
+
+# 11. Revision History
+
+11.1. This constitution SHALL record canonical revisions here.
+
+11.2. Revision History:
 
 - 2026-07-03: Initial canonical draft established from accepted ontology and accepted ADRs.
 - 2026-07-03: Synchronized accepted ontological discoveries from session footprint corpus with canonical philosophical commitments.
