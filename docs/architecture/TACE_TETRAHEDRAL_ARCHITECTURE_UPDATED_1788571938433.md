@@ -40,8 +40,8 @@ topological realization, physical embodiment, or other lawful modes.
 
 ## 5. Matrix
 
-The Matrix is the primordial structural individuality that arises from Prime Potency as its
-immediate source; Intelligence informs its structure through Structural Patterning.
+The Matrix is the primordial structural individuality, created simultaneously with Prime Potency,
+Intelligence and Consciousness in the Metaphysical Singularity as one of the four constitutive principles of the primordial entity; Intelligence informs its structure through Structural Patterning.
 
 It determines admissibility and constitutionally realizes mathematical structures
 through operative determination of Q-Form.
