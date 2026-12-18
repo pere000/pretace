@@ -77,7 +77,7 @@ Historical participation presupposes substantiation and is broader than physical
 
 ### 4.2 Matrix
 
-The **Matrix** is the primordial structural individuality constituted through Structural Patterning by Intelligence. It determines admissibility and constitutionally realizes mathematical structures through operative determination of Q-Form. It has actualizing potency but does not possess consciousness, intentionality, agency, or free will.
+The **Matrix** is the primordial structural individuality that arises from Prime Potency as its immediate source; Intelligence informs its structure through Structural Patterning. It determines admissibility and constitutionally realizes mathematical structures through operative determination of Q-Form. It has actualizing potency but does not possess consciousness, intentionality, agency, or free will.
 
 The Matrix is not merely a container for admissible structures. It establishes the lawful constitutional order through which Q-Form determines the proper mode of realization of an admissible mathematical structure. In the current formulation, the Matrix does not itself substantiate possibilities or perform historical participation; it establishes the order within which those operations occur.
 
@@ -98,8 +98,8 @@ Every lawful physical organization presupposes Matrix and Q-Form together: witho
 
 Intelligence informs Creation through two irreducible modes that do not divide Intelligence:
 
-- **Structural Patterning or Structural Informing:** constitutes objective lawful organization and the Matrix.
-- **Intentional Patterning or Intentional Informing:** constitutes subjective participation, understanding, intentionality, freedom, and Consciousness.
+- **Structural Patterning or Structural Informing:** informs objective lawful organization and the structure of the Matrix.
+- **Intentional Patterning or Intentional Informing:** informs subjective participation, understanding, intentionality, freedom, and the acts of Consciousness.
 
 **Aesthesis** is the intrinsic principle of Intelligence, its Sense of Flow. It gives each individual form its configuration and specific boundary or limit, determining the unity Intelligence must preserve. It grounds discernibility, individuability, differentiability, and manifestability. It preserves identity through continuous lawful succession in the flow of shifts. Aesthesis is involved in both Structural Patterning and Intentional Patterning.
 
@@ -123,7 +123,7 @@ The Matrix determines mathematical organization; Q-Form instantiates it as quant
 
 ### 4.8 Consciousness and perception
 
-**Consciousness** is the primordial ontological individuality constituted through Intentional Informing or Intentional Patterning. It is the principle through which created beings intentionally participate in Intelligence. It does not create intelligibility or determine objective reality; it participates in intelligibility through semantic organization.
+**Consciousness** is the primordial ontological individuality that participates in the Pure Consciousness of the Creator; Intelligence informs its acts through Intentional Informing or Intentional Patterning. It is the principle through which created beings intentionally participate in Intelligence. It does not create intelligibility or determine objective reality; it participates in intelligibility through semantic organization.
 
 Consciousness is the ontological ground of intentional cognition: perception, understanding, thought, judgment, meaning, communication, and freedom. Perception is intentional participation through which Consciousness apprehends semantic structures corresponding to objective mathematical structures. A conceptual sequence is:
 
@@ -467,7 +467,7 @@ The long HTML document titled **Intelligence, Consciousness and the Ontology of 
 Its main claims are:
 
 - Intelligence is universal intelligibility, dynamic organization, discernment, order, and evolution, not subject, faculty, thought, consciousness, information, language, or knowledge.
-- Creation begins through Structural Informing and Intentional Informing, producing Matrix and Consciousness as distinct primordial individualities within one Intelligence.
+- Creation begins through Structural Informing and Intentional Informing: the first informs the structure of the Matrix, which arises from Prime Potency; the second informs the acts of Consciousness, which participates in the Pure Consciousness of the Creator. Matrix and Consciousness remain distinct primordial individualities within one Intelligence.
 - Matrix determines admissible mathematical structures and does not think or possess consciousness.
 - Consciousness is intentional participation in Intelligence and grounds perception, understanding, thought, judgment, meaning, communication, and freedom; it does not create intelligibility or determine objective reality.
 - Mathematical structures are objective, Matrix-determined lawful organization; semantic structures are subjective, Consciousness-constituted intentional organization. Neither is reducible to the other, and both participate in Intelligence.
