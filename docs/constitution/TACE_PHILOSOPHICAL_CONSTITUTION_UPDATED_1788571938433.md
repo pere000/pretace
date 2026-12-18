@@ -112,15 +112,15 @@ This constitution is subordinate to accepted ontology and accepted ADRs.
 
 # 5. Fundamental Ontological Principles
 
-5.1. Being SHALL be understood through the ordered relation of Creator, creation, potency, form, and actualization.
+5.1. Ens belonging to Creation SHALL be understood through the ordered relation of Creator, creation, potency, form, and actualization.
 
-5.2. Created being SHALL participate in the Whole.
+5.2. Every ens belonging to Creation SHALL participate in the Whole.
 
-5.3. Created being SHALL receive intelligibility through form.
+5.3. Every ens belonging to Creation SHALL receive intelligibility through form.
 
-5.4. Actualization SHALL be the passage from potency to determinate being.
+5.4. Actualization SHALL be the passage from potency to determinate ens.
 
-5.5. Participation SHALL express the ordered dependence of created being upon the Logos.
+5.5. Participation SHALL express the ordered dependence of every ens belonging to Creation upon the Logos.
 
 5.6. The Matrix SHALL be a created ontological order.
 
@@ -138,7 +138,7 @@ This constitution is subordinate to accepted ontology and accepted ADRs.
 
 # 6. Canonical Relations Among First Principles
 
-6.1. The Logos SHALL stand as the source of all created being.
+6.1. The Logos SHALL stand as the source of every ens belonging to Creation.
 
 6.2. Prime Potency SHALL arise within creation and SHALL NOT be uncreated.
 
@@ -196,7 +196,7 @@ This constitution is subordinate to accepted ontology and accepted ADRs.
 
 9.3. Nothing SHALL exist outside the Whole.
 
-9.4. Created beings SHALL be intelligible only within the Whole.
+9.4. Ens belonging to Creation SHALL be intelligible only within the Whole.
 
 9.5. The canonical order of reality SHALL preserve distinction between Creator and creation.
 
