@@ -60,7 +60,7 @@ Physical embodiment is only one particular mode of historical participation.
 
 # 5. Matrix
 
-The Matrix is the primordial structural individuality constituted through Structural Patterning by Intelligence.
+The Matrix is the primordial structural individuality that arises from Prime Potency as its immediate source; Intelligence informs its structure through Structural Patterning.
 
 It does not merely contain admissible structures.
 
@@ -90,8 +90,8 @@ Intelligence is the universal informing power and the constitutional Power to Fl
 
 It manifests through two irreducible informing modes.
 
-- Structural Patterning → Matrix
-- Intentional Patterning → Consciousness
+- Structural Patterning → the structure of the Matrix
+- Intentional Patterning → the acts of Consciousness
 
 Its intrinsic principle is Aesthesis.
 

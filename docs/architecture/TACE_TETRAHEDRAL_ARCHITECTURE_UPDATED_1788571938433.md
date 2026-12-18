@@ -40,8 +40,8 @@ topological realization, physical embodiment, or other lawful modes.
 
 ## 5. Matrix
 
-The Matrix is the primordial structural individuality constituted through
-Structural Patterning by Intelligence.
+The Matrix is the primordial structural individuality that arises from Prime Potency as its
+immediate source; Intelligence informs its structure through Structural Patterning.
 
 It determines admissibility and constitutionally realizes mathematical structures
 through operative determination of Q-Form.
@@ -70,8 +70,8 @@ Intelligence is the universal informing power and constitutional Power to Flow.
 
 It manifests through two irreducible informing modes:
 
-- Structural Patterning → Matrix.
-- Intentional Patterning → Consciousness.
+- Structural Patterning → the structure of the Matrix.
+- Intentional Patterning → the acts of Consciousness.
 
 Its intrinsic principle is Aesthesis.
 
