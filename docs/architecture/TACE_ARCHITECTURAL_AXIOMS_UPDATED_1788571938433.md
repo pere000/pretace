@@ -234,6 +234,23 @@ The Physics Tetrahedron constitutes the minimal constitutional geometry of physi
 
 ---
 
+# 14A. G-Wisdom Tetrahedron
+
+Vertices:
+
+- Experience
+- Reason
+- Faith
+- Consensus World
+
+Center of Gravity:
+
+- G-Wisdom
+
+The G-Wisdom Tetrahedron expresses the four vias of knowing through which the Creator can be known. The vias coincide in G-Wisdom, where their apparent contradictions are resolved. Reason suffices for the logically most probable conclusion that the Creator exists; faith is required for a full relation with the Creator.
+
+---
+
 # 15. Tetrahedral Architecture
 
 The tetrahedra are not isolated.

@@ -248,6 +248,12 @@ An earlier version of the axioms used vertices Aesthesis, Perception, Volition, 
 - Center: G-Mode of Person.
 - Meaning: the human being as a hylomorphic person. The human soul is the substantial form created at conception and is not a pre-existent angel-like substance.
 
+### 5.11 G-Wisdom Tetrahedron
+
+- Vertices: Experience, Reason, Faith, Consensus World (the four vias of knowing).
+- Center: G-Wisdom.
+- Meaning: the four vias through which the Creator can be known coincide in G-Wisdom, where their apparent contradictions are resolved. Reason suffices for the logically most probable conclusion that the Creator exists; faith is required for a full relation with the Creator.
+
 ## 6.1 Human being as bounded quantum-field lattice and finite quantum thread
 
 A current TACE architectural development further specifies the structural individuality of the human being while preserving Aristotelian–Thomistic hylomorphism. This development should be treated as a **proposed architectural formulation unless and until explicitly accepted as canonical**.
