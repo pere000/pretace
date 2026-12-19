@@ -174,6 +174,14 @@ This constitution is subordinate to accepted ontology and accepted ADRs.
 
 7.6. At human conception, the creation of an individual human soul and the historical emergence of embodied human participation SHALL be treated as one ontological beginning of the human being.
 
+7.7. The Creator SHALL be knowable through four vias: experience, reason, faith and the Consensus World.
+
+7.8. Reason SHALL suffice to reach the logically most probable conclusion that the Creator exists, as confirmed by experiencing both faith and socially and consciously Consensus World phenomena.
+
+7.9. Faith SHALL be required for a full relation with the Creator.
+
+7.10. The four vias SHALL coincide in G-Wisdom, the center of gravity of the tetrahedron whose vertices are experience, reason, faith and the Consensus World; at G-Wisdom the apparent contradictions among the four vias SHALL be resolved.
+
 # 8. Angelic Commitments
 
 8.1. Angels SHALL be real created beings.
@@ -226,6 +234,7 @@ This constitution is subordinate to accepted ontology and accepted ADRs.
 
 - 2026-07-03: Initial canonical draft established from accepted ontology and accepted ADRs.
 - 2026-07-03: Synchronized accepted ontological discoveries from session footprint corpus with canonical philosophical commitments.
+- 2026-12-19: Rules 7.7 to 7.10 added: the Creator is knowable through four vias that coincide in G-Wisdom.
 
 
 ## Principle of Developmental Intelligence
