@@ -247,7 +247,7 @@ Center of Gravity:
 
 - G-Wisdom
 
-The G-Wisdom Tetrahedron expresses the four vias of knowing through which the Creator can be known. The vias coincide in G-Wisdom, where their apparent contradictions are resolved. Reason suffices for the logically most probable conclusion that the Creator exists; faith is required for a full relation with the Creator.
+The G-Wisdom Tetrahedron expresses the four vias of knowing through which the Creator can be known. The vias coincide in G-Wisdom, where their apparent contradictions are resolved; the Consensus World confirms the evidence through agreement among persons. Reason suffices for the logically most probable conclusion that the Creator exists; faith is required for a full relation with the Creator.
 
 ---
 

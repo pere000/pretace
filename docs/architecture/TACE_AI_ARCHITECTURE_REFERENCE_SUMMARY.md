@@ -252,7 +252,7 @@ An earlier version of the axioms used vertices Aesthesis, Perception, Volition, 
 
 - Vertices: Experience, Reason, Faith, Consensus World (the four vias of knowing).
 - Center: G-Wisdom.
-- Meaning: the four vias through which the Creator can be known coincide in G-Wisdom, where their apparent contradictions are resolved. Reason suffices for the logically most probable conclusion that the Creator exists; faith is required for a full relation with the Creator.
+- Meaning: the four vias through which the Creator can be known coincide in G-Wisdom, where their apparent contradictions are resolved; the Consensus World confirms the evidence through agreement among persons. Reason suffices for the logically most probable conclusion that the Creator exists; faith is required for a full relation with the Creator.
 
 ## 6.1 Human being as bounded quantum-field lattice and finite quantum thread
 

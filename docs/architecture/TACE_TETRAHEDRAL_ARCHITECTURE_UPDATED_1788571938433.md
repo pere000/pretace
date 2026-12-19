@@ -317,9 +317,9 @@ Center:
 - G-Wisdom
 
 Experience begins with perceptions from the senses and from feeling; appetitive
-experience gives evidence of truth, which reason and the Consensus World then
-confirm. Reason suffices to reach the logically most probable conclusion that
-the Creator exists. Faith is required for a full relation with the Creator. The
+experience gives evidence of truth, which reason confirms and which, through
+agreement among persons, the Consensus World confirms. Reason suffices to reach
+the logically most probable conclusion that the Creator exists. Faith is required for a full relation with the Creator. The
 Consensus World is the ordinary waking world that the neuropsyche builds by
 default and that persons of a species share. The four vias coincide in
 G-Wisdom, where the apparent contradictions among them are resolved.
