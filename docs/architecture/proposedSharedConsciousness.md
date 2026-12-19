@@ -1,7 +1,7 @@
 # The Architecture of Shared Consciousness: A TACE Teaching Framework
 *Physical reality, the angels and human awareness, stated in TACE terms*
 
-**Status: proposed working document. It is not canonical** (canonical status needs the author's explicit acceptance). Where a term has a Glossary entry, it has that sense here and no other. Catholic doctrine and Thomistic teaching appear only as contrast; they never define a TACE term. Every link points to the Glossary as it stands on `main` at commit 5528b2d, except those in Module 7, which point to commit b3aca3d.
+**Status: proposed working document. It is not canonical** (canonical status needs the author's explicit acceptance). Where a term has a Glossary entry, it has that sense here and no other. Catholic doctrine and Thomistic teaching appear only as contrast; they never define a TACE term. Every link points to the Glossary as it stands on `main` at commit 5528b2d, except those in Module 7, which point to commit b3aca3d, and those in the Angels contrast of Module 1, which point to commit 8a72812.
 
 ---
 
@@ -39,7 +39,7 @@
 
 **Contrast with Aristotle and Aquinas.**
 - **Forms.** Aristotle rejects Forms that exist apart from things ([Metaphysics, as presented by the Internet Encyclopedia of Philosophy](https://iep.utm.edu/aristotle-metaphysics/)). Aquinas keeps forms in things and puts the exemplars in the mind of God ([I, q. 15](https://www.newadvent.org/summa/1015.htm)). **School.** **TACE position:** agrees with both against Platonism, and drifts from both by affirming a Realm of Forms.
-- **Angels.** Aquinas says angels are immaterial forms, not composed of matter and form ([I, q. 50](https://www.newadvent.org/summa/1050.htm)). **Doctrine** says only that they are purely spiritual creatures; the rest is **school**. **TACE position:** drifts. The Angels entry says they are constituted by a hylomorphic union of Consciousness and Intelligence, which is a composition of two principles and not of matter and form.
+- **Angels.** Aquinas says angels are immaterial forms, not composed of matter and form ([I, q. 50](https://www.newadvent.org/summa/1050.htm)). **Doctrine** says only that they are purely spiritual creatures; the rest is **school**. **TACE.** The [Angels](https://github.com/pere000/pretace/blob/8a72812/docs/taceDoc/TACE_AI_CONCEPTS.txt#L3) entry says that angels are constituted by two irreducible principles, Consciousness and Intelligence, and that their mode is [Idiomorphic](https://github.com/pere000/pretace/blob/8a72812/docs/architecture/TACE_TETRAHEDRAL_ARCHITECTURE_UPDATED_1788571938433.md#L278): they are not constituted through the hylomorphic unity of Form and Q-Form that characterizes physical substances. Their operation is formally transparent through the Q-Form ([Formally Transparent Participation](https://github.com/pere000/pretace/blob/8a72812/docs/architecture/TACE_TETRAHEDRAL_ARCHITECTURE_UPDATED_1788571938433.md#L354)), and the nature of the substrate in them is unknowable. **TACE position:** agrees that angels are not composed of matter and form in the physical mode; drifts in holding that their operation is formally transparent through the Q-Form, whose substrate in them is unknowable, which Aquinas does not say.
 - **"Being".** In Aristotle and Aquinas "being" is the general word, covering substances and accidents alike. **School.** **TACE position:** contradicts this use, by design: the Glossary calls the general word Ens and keeps Being for what is conscious or alive by Autopoiesis.
 
 ---
