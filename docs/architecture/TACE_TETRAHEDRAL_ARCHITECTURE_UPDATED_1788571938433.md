@@ -301,6 +301,29 @@ The human soul is the substantial form of the individual human being and is
 historically created at conception; it is not a pre-existent angel-like
 substance.
 
+## 19A. G-Wisdom Tetrahedron
+
+The G-Wisdom Tetrahedron organizes the four vias through which the Creator can
+be known (Philosophical Constitution, rules 7.7 to 7.10). Its vertices are vias
+of knowing.
+
+Vertices:
+- Experience
+- Reason
+- Faith
+- Consensus World
+
+Center:
+- G-Wisdom
+
+Experience begins with perceptions from the senses and from feeling; appetitive
+experience gives evidence of truth, which reason and the Consensus World then
+confirm. Reason suffices to reach the logically most probable conclusion that
+the Creator exists. Faith is required for a full relation with the Creator. The
+Consensus World is the ordinary waking world that the neuropsyche builds by
+default and that persons of a species share. The four vias coincide in
+G-Wisdom, where the apparent contradictions among them are resolved.
+
 ## 20. Structural Formal Substances
 
 A Structural Formal Substance is distinct from a mere possibility and from a
